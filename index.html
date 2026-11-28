@@ -5,17 +5,17 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#080808" name="theme-color"/>
-<title>Разработка сайтов под ключ — centner.club</title>
-<meta name="description" content="Разработка сайтов под ключ: лендинги, многостраничные сайты и интерактивные проекты. Современный дизайн, адаптивная вёрстка и запуск сайта.">
+<title>Разработка сайтов под ключ — centner.club | Frontend-разработчик</title>
+<meta name="description" content="Разработка сайтов под ключ: лендинги, многостраничные сайты и интерактивные веб-проекты. Современный дизайн, адаптивная вёрстка, анимации и внимание к деталям."/>
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
 <meta name="author" content="centner.club"/>
-<link rel="canonical" href="https://pewdoraze228.github.io/centnerclub-site/"/>
+<link rel="canonical" href="https://centnerclub.vercel.app/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="ru_RU"/>
 <meta property="og:site_name" content="centner.club"/>
-<meta property="og:url" content="https://pewdoraze228.github.io/centnerclub-site/"/>
+<meta property="og:url" content="https://centnerclub.vercel.app/"/>
 <meta property="og:title" content="Разработка сайтов под ключ — centner.club"/>
-<meta property="og:description" content="Разработка лендингов, многостраничных сайтов и интерактивных веб-проектов. Дизайн, адаптивная разработка и запуск.">
+<meta property="og:description" content="Создание современных сайтов: лендинги, сайты компаний и интерактивные веб-проекты. Дизайн, разработка и запуск."/>
 <meta name="twitter:card" content="summary"/>
 <meta name="twitter:title" content="Разработка сайтов под ключ — centner.club"/>
 <meta name="twitter:description" content="Современные сайты, адаптивная вёрстка, интерактивные элементы и анимации."/>
@@ -26,9 +26,9 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://pewdoraze228.github.io/centnerclub-site/#organization",
+      "@id": "https://centnerclub.vercel.app/#organization",
       "name": "centner.club",
-      "url": "https://pewdoraze228.github.io/centnerclub-site/",
+      "url": "https://centnerclub.vercel.app/",
       "description": "Разработка сайтов под ключ: лендинги, многостраничные сайты и интерактивные веб-проекты.",
       "sameAs": [
         "https://t.me/BellomorkanaI",
@@ -37,13 +37,13 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://pewdoraze228.github.io/centnerclub-site/#website",
-      "url": "https://pewdoraze228.github.io/centnerclub-site/",
+      "@id": "https://centnerclub.vercel.app/#website",
+      "url": "https://centnerclub.vercel.app/",
       "name": "centner.club",
       "description": "Портфолио frontend-разработчика и услуги по созданию современных сайтов под ключ.",
       "inLanguage": "ru-RU",
       "publisher": {
-        "@id": "https://pewdoraze228.github.io/centnerclub-site/#organization"
+        "@id": "https://centnerclub.vercel.app/#organization"
       }
     }
   ]
@@ -872,4 +872,1218 @@ main, header, footer { position: relative; z-index: 1; }
 .ec-input{transition:border-color .2s ease,box-shadow .2s ease,background .2s ease}
 .ec-field:hover .ec-input{border-color:#b77a80;box-shadow:0 0 0 2px #dc5b7110}
 .ec-summary{animation:summary-in .55s .16s both}
-@keyframes
+@keyframes summary-in{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:translateX(0)}}
+
+/* Аналитика: плавное появление графиков, карточек и строк таблицы */
+.ad-sidebar a,.ad-sidebar span,.ad-nav-item{transition:background .2s ease,color .2s ease,transform .2s ease}
+.ad-sidebar a:hover,.ad-sidebar span:hover,.ad-nav-item:hover{color:#b6a8ff;transform:translateX(2px)}
+.ad-kpi,.ad-panel,.ad-report-card{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.ad-kpi:hover,.ad-panel:hover,.ad-report-card:hover{transform:translateY(-3px);border-color:#8170ed55;box-shadow:0 9px 22px #080b171c}
+.ad-chart path,.ad-chart polyline{stroke-dasharray:900;stroke-dashoffset:900}
+.project-slide.is-active .ad-chart path,.project-slide.is-active .ad-chart polyline{animation:chart-line-draw 1.5s .15s ease forwards}
+@keyframes chart-line-draw{to{stroke-dashoffset:0}}
+.ad-chart rect,.ad-bars i{transform-box:fill-box;transform-origin:bottom;animation:chart-bar-in .75s cubic-bezier(.2,.8,.2,1) both}
+.ad-chart rect:nth-child(2n){animation-delay:.07s}.ad-chart rect:nth-child(3n){animation-delay:.14s}
+@keyframes chart-bar-in{from{transform:scaleY(.08);opacity:.35}to{transform:scaleY(1);opacity:1}}
+.ad-table tbody tr{transition:background .2s ease}
+.ad-table tbody tr:hover{background:#8b7cf21a}
+.ad-status{transition:background .2s ease,transform .2s ease}
+.ad-status:hover{transform:scale(1.04)}
+
+/* Дизайн-студия: движение объекта и интерактивная сетка работ */
+.sk-art,.sk-orb{animation:studio-object-float 7s ease-in-out infinite}
+@keyframes studio-object-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(2deg)}}
+.sk-art-ring{animation:studio-ring-turn 18s linear infinite}
+@keyframes studio-ring-turn{to{transform:rotate(333deg)}}
+.sk-work-tile{cursor:pointer;transition:transform .35s ease,filter .35s ease}
+.sk-work-tile img{transition:transform .8s cubic-bezier(.2,.75,.25,1),filter .5s ease}
+.sk-work-tile:hover{transform:translateY(-3px);filter:saturate(1.12)}
+.sk-work-tile:hover img{transform:scale(1.065)}
+.sk-tile-shape{transition:transform .8s cubic-bezier(.2,.75,.25,1),box-shadow .5s ease}
+.sk-work-tile:hover .sk-tile-shape{transform:rotateX(62deg) rotate(-18deg) scale(1.08);box-shadow:0 0 0 16px #ffffff20,0 0 0 34px #ffffff10}
+.sk-filter-control{cursor:pointer;transition:color .2s ease}
+.sk-filter-control:hover{color:#788c61!important}
+.sk-link{display:inline-flex;align-items:center;gap:7px;transition:gap .25s ease,color .25s ease;cursor:pointer}
+.sk-link:hover{gap:13px;color:#72845d}
+
+/* Фитнес-платформа: карточки программ, прогресс и расписание */
+.pf-navlinks span,.pf-member,.pf-cta,.pf-next-cta,.pf-program,.pf-day{cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease,box-shadow .25s ease}
+.pf-navlinks span:hover{color:#df5038}
+.pf-member:hover,.pf-cta:hover,.pf-next-cta:hover{background:#df5038;color:#fff;transform:translateY(-2px);box-shadow:0 7px 16px #df503833}
+.pf-photo img{transform:scale(1.02);transition:transform 1s ease}
+.project-slide.is-active .pf-photo img{animation:fitness-photo-drift 13s ease-in-out infinite alternate}
+@keyframes fitness-photo-drift{to{transform:scale(1.1) translateX(-1%)}}
+.pf-program{transition:transform .3s ease,box-shadow .3s ease}
+.pf-program:hover{transform:translateY(-4px);box-shadow:0 12px 22px #1a201b20}
+.pf-program-visual:before{transition:transform .6s cubic-bezier(.2,.75,.25,1)}
+.pf-program:hover .pf-program-visual:before{transform:rotate(-6deg) scale(1.07)}
+.pf-progress-track i{transform-origin:left;animation:progress-fill 1.2s .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes progress-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.pf-bar-col i{transform-origin:bottom;animation:fitness-bars .8s cubic-bezier(.2,.8,.2,1) both}
+.pf-bar-col:nth-child(2) i{animation-delay:.06s}.pf-bar-col:nth-child(3) i{animation-delay:.12s}.pf-bar-col:nth-child(4) i{animation-delay:.18s}.pf-bar-col:nth-child(5) i{animation-delay:.24s}.pf-bar-col:nth-child(6) i{animation-delay:.3s}.pf-bar-col:nth-child(7) i{animation-delay:.36s}
+@keyframes fitness-bars{from{transform:scaleY(.05);opacity:.35}to{transform:scaleY(1);opacity:1}}
+.pf-day{border-radius:5px}
+.pf-day:hover,.pf-day.is-selected{background:#f9e4de;color:#d84c35;transform:translateY(-2px)}
+.pf-day.done i{transition:transform .2s ease}
+.pf-day.done:hover i{transform:scale(1.2)}
+
+@media (prefers-reduced-motion: reduce){
+  .project-slide.is-active .mock-screen > *,
+  .project-slide.is-active .ec-photo img,
+  .project-slide.is-active .ad-chart path,
+  .project-slide.is-active .ad-chart polyline,
+  .ad-chart rect,.ad-bars i,.sk-art,.sk-orb,.sk-art-ring,
+  .project-slide.is-active .pf-photo img,.pf-progress-track i,.pf-bar-col i,
+  .ec-summary{animation:none!important;stroke-dashoffset:0!important}
+  .ec-product,.pf-program,.sk-work-tile,.pf-day{transition:none!important}
+}
+
+/* ОКНО ВЫБОРА СПОСОБА СВЯЗИ */
+.contact-modal{position:fixed;inset:0;z-index:10020;display:grid;place-items:center;padding:22px;background:rgba(0,0,0,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s ease}
+.contact-modal.is-open{opacity:1;visibility:visible}
+.contact-modal__panel{position:relative;width:min(470px,100%);padding:clamp(26px,5vw,42px);border:1px solid rgba(204,255,0,.28);border-radius:24px;background:linear-gradient(145deg,rgba(27,29,20,.98),rgba(10,11,10,.98));box-shadow:0 35px 100px #000b,0 0 55px rgba(204,255,0,.08);transform:translateY(18px) scale(.97);transition:transform .38s cubic-bezier(.22,1,.36,1);overflow:hidden}
+.contact-modal.is-open .contact-modal__panel{transform:translateY(0) scale(1)}
+.contact-modal__panel:before{content:"";position:absolute;width:240px;height:240px;right:-115px;top:-135px;border-radius:50%;background:rgba(204,255,0,.12);filter:blur(35px);pointer-events:none}
+.contact-modal__close{position:absolute;top:16px;right:16px;width:38px;height:38px;border:1px solid var(--stroke);border-radius:50%;background:rgba(255,255,255,.04);color:var(--text);font-size:22px;line-height:1;transition:background .2s,color .2s,transform .2s}
+.contact-modal__close:hover{background:var(--accent);color:#080808;transform:rotate(90deg)}
+.contact-modal__eyebrow{display:flex;align-items:center;gap:9px;color:var(--accent);font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px}
+.contact-modal__eyebrow:before{content:"";width:20px;height:2px;background:var(--accent)}
+.contact-modal__title{font-family:'Syne',sans-serif;font-size:clamp(1.8rem,6vw,2.55rem);line-height:1.02;letter-spacing:-.045em;margin:0 38px 12px 0}
+.contact-modal__copy{color:var(--muted);font-size:.98rem;line-height:1.65;margin-bottom:26px;max-width:340px}
+.contact-modal__choices{display:grid;gap:11px}
+.contact-choice{display:flex;align-items:center;gap:15px;padding:15px 17px;border:1px solid var(--stroke);border-radius:15px;background:rgba(255,255,255,.035);transition:transform .25s cubic-bezier(.22,1,.36,1),border-color .25s,background .25s;}
+.contact-choice:hover{transform:translateY(-3px);border-color:rgba(204,255,0,.48);background:rgba(204,255,0,.07)}
+.contact-choice__icon{width:45px;height:45px;flex:0 0 45px;display:grid;place-items:center;border-radius:13px;background:rgba(204,255,0,.1);color:var(--accent)}
+.contact-choice__icon svg{width:23px;height:23px;display:block}
+.contact-choice__text{display:grid;gap:2px;flex:1}
+.contact-choice__text strong{font-size:1rem;font-weight:700}
+.contact-choice__text small{font-size:.8rem;color:var(--muted)}
+.contact-choice__arrow{font-size:1.2rem;color:var(--accent);transition:transform .25s}
+.contact-choice:hover .contact-choice__arrow{transform:translate(3px,-3px)}
+.contact-modal__note{margin-top:19px;color:#777;font-size:.75rem;line-height:1.5}
+body.contact-modal-open{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.contact-modal,.contact-modal__panel,.contact-choice,.contact-choice__arrow{transition:none}}
+
+
+/* ============================================================
+   ИНТЕРАКТИВНЫЙ БРИФ — CENTNER.CLUB
+   ============================================================ */
+.brief-section{position:relative;padding:clamp(70px,9vw,124px) 0;overflow:hidden}
+.brief-section:before{content:"";position:absolute;width:520px;height:520px;right:-260px;top:5%;border-radius:50%;background:rgba(204,255,0,.055);filter:blur(90px);pointer-events:none}
+.brief-shell{position:relative;display:grid;grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr);gap:clamp(28px,5vw,72px);align-items:start}
+.brief-intro{position:sticky;top:120px}
+.brief-kicker{display:flex;align-items:center;gap:10px;color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:20px}
+.brief-kicker:before{content:"";width:22px;height:2px;background:var(--accent)}
+.brief-title{font-family:'Syne',sans-serif;font-size:clamp(2.2rem,4.6vw,4.25rem);line-height:.98;letter-spacing:-.055em;margin:0 0 22px;max-width:520px}
+.brief-intro p{max-width:390px;color:var(--muted);line-height:1.8;font-size:1rem}
+.brief-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:32px;color:var(--muted);font-size:.78rem}
+.brief-meta span{display:flex;align-items:center;gap:7px}.brief-meta i{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+.brief-card{position:relative;border:1px solid rgba(255,255,255,.11);border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.018));-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);padding:clamp(22px,4vw,38px);box-shadow:0 30px 90px rgba(0,0,0,.22)}
+.brief-top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:25px}
+.brief-step-label{font-size:.75rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.brief-progress{display:flex;gap:6px;align-items:center}.brief-progress span{height:4px;width:27px;border-radius:10px;background:rgba(255,255,255,.14);transition:background .3s,width .3s}.brief-progress span.is-active{background:var(--accent);width:40px;box-shadow:0 0 12px rgba(204,255,0,.25)}
+.brief-question{font-family:'Syne',sans-serif;font-size:clamp(1.35rem,2.5vw,2rem);letter-spacing:-.035em;line-height:1.12;margin:0 0 9px}
+.brief-hint{font-size:.88rem;line-height:1.6;color:var(--muted);margin:0 0 23px}
+.brief-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.brief-option{position:relative;display:flex;align-items:center;gap:12px;min-height:68px;padding:13px 14px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(255,255,255,.025);color:var(--text);text-align:left;transition:transform .25s,border-color .25s,background .25s,box-shadow .25s;cursor:pointer}
+.brief-option:hover{transform:translateY(-2px);border-color:rgba(204,255,0,.4);background:rgba(204,255,0,.045)}
+.brief-option.is-selected{border-color:rgba(204,255,0,.72);background:rgba(204,255,0,.085);box-shadow:inset 0 0 0 1px rgba(204,255,0,.12)}
+.brief-option__icon{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:10px;background:rgba(204,255,0,.09);color:var(--accent);font-size:1rem}
+.brief-option__copy{display:grid;gap:3px;min-width:0}.brief-option__copy strong{font-size:.88rem;font-weight:750}.brief-option__copy small{font-size:.72rem;color:var(--muted);line-height:1.35}
+.brief-option__check{margin-left:auto;width:17px;height:17px;flex:0 0 17px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;color:#10110a;font-size:10px;transition:all .2s}.brief-option.is-selected .brief-option__check{background:var(--accent);border-color:var(--accent)}
+.brief-options--features{grid-template-columns:repeat(2,minmax(0,1fr))}.brief-options--features .brief-option{min-height:58px}
+.brief-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:26px;padding-top:21px;border-top:1px solid rgba(255,255,255,.09)}
+.brief-nav__back{border:0;background:transparent;color:var(--muted);padding:12px 0;font:inherit;font-size:.88rem;transition:color .2s}.brief-nav__back:hover{color:var(--text)}
+.brief-nav__next{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 20px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:#0a0b07;font:inherit;font-size:.85rem;font-weight:850;transition:transform .25s,box-shadow .25s}.brief-nav__next:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(204,255,0,.2)}
+.brief-nav__next:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+.brief-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.brief-field{display:grid;gap:7px}.brief-field--wide{grid-column:1/-1}.brief-field label{font-size:.75rem;color:var(--muted);font-weight:700}.brief-field input,.brief-field textarea{width:100%;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:rgba(0,0,0,.2);color:var(--text);font:inherit;font-size:.9rem;padding:13px 14px;outline:none;transition:border-color .2s,box-shadow .2s}.brief-field input:focus,.brief-field textarea:focus{border-color:rgba(204,255,0,.65);box-shadow:0 0 0 3px rgba(204,255,0,.08)}.brief-field textarea{min-height:90px;resize:vertical}
+.brief-summary{margin-top:18px;padding:16px;border:1px solid rgba(204,255,0,.2);border-radius:14px;background:rgba(204,255,0,.045);font-size:.82rem;line-height:1.65;color:var(--muted)}.brief-summary strong{color:var(--text)}
+.brief-error{min-height:18px;margin-top:9px;color:#ff8e83;font-size:.78rem}
+.brief-success{display:none;text-align:center;padding:28px 8px}.brief-success.is-visible{display:block;animation:briefIn .45s ease both}.brief-success__mark{width:58px;height:58px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:rgba(204,255,0,.12);color:var(--accent);font-size:1.6rem}.brief-success h3{font-family:'Syne',sans-serif;font-size:1.8rem;margin:0 0 10px}.brief-success p{max-width:390px;margin:0 auto 22px;color:var(--muted);line-height:1.7;font-size:.9rem}
+.brief-pane{animation:briefIn .35s ease both}@keyframes briefIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.brief-shell{grid-template-columns:1fr;gap:30px}.brief-intro{position:relative;top:auto}.brief-intro p{max-width:560px}.brief-meta{margin-top:18px}}
+@media(max-width:560px){.brief-options,.brief-options--features{grid-template-columns:1fr}.brief-card{padding:21px 17px;border-radius:19px}.brief-option{min-height:60px}.brief-fields{grid-template-columns:1fr}.brief-field--wide{grid-column:auto}.brief-nav__next{padding:0 16px}.brief-progress span{width:18px}.brief-progress span.is-active{width:29px}}
+@media(prefers-reduced-motion:reduce){.brief-pane,.brief-success.is-visible{animation:none}.brief-option,.brief-nav__next,.brief-progress span{transition:none}}
+/* Курсор всегда поверх интерфейса; системное уменьшение движения не отключает сам курсор. */
+.cursor{z-index:2147483000!important;pointer-events:none!important}
+@media(hover:hover) and (pointer:fine){body.has-cursor,body.has-cursor *{cursor:none!important}body.has-cursor input,body.has-cursor textarea{cursor:text!important}}
+
+
+/* Тонкие векторные стрелки навигации — чёткие на Retina и не перетягивают внимание. */
+.ui-arrow{width:15px;height:15px;display:inline-block;flex:0 0 15px;vertical-align:middle;overflow:visible;color:currentColor;transition:transform .22s ease,opacity .22s ease;opacity:.78}
+a:hover .ui-arrow,button:hover .ui-arrow,.contact-choice:hover .ui-arrow{transform:translate(2px,-2px);opacity:1}
+.ui-arrow--left{transform:rotate(180deg)}
+.brief-send-actions{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
+.brief-send-actions .brief-nav__next{min-width:190px}
+.brief-send-actions .brief-send-vk{background:rgba(255,255,255,.045);color:var(--text);border-color:rgba(255,255,255,.16)}
+.brief-send-actions .brief-send-vk:hover{border-color:rgba(204,255,0,.45);box-shadow:0 10px 28px rgba(0,0,0,.22)}
+.brief-copy-note{min-height:18px;margin:10px 0 0;color:var(--muted);font-size:.73rem}
+
+
+/* Чёткие подписи концептуальных работ и примечание к стартовым ценам */
+.work__concept{display:inline-flex;align-items:center;gap:7px;margin:0 0 12px;padding:6px 10px;border:1px solid rgba(204,255,0,.22);border-radius:999px;background:rgba(204,255,0,.055);color:var(--accent);font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.work__concept::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 9px rgba(204,255,0,.55)}
+@media(max-width:720px){.services__note{font-size:.88rem!important}}
+
+/* FIX 2026-11-28: Aurora Dashboard layout */
+.ad-screen{
+  display:grid !important;
+  grid-template-columns:minmax(104px,18%) minmax(0,1fr) !important;
+  grid-template-rows:minmax(0,1fr) !important;
+  width:100% !important; min-width:0 !important; max-width:100% !important;
+  height:100% !important; overflow:hidden !important;
+}
+.ad-screen > .ad-sidebar{
+  grid-column:1 !important; grid-row:1 !important;
+  display:flex !important; width:auto !important; min-width:0 !important;
+  max-width:none !important; overflow:hidden !important; box-sizing:border-box !important;
+}
+.ad-screen > .ad-main{
+  grid-column:2 !important; grid-row:1 !important;
+  display:block !important; width:auto !important; min-width:0 !important;
+  max-width:none !important; overflow:hidden !important; box-sizing:border-box !important;
+}
+.ad-main > *{min-width:0}
+.ad-kpis,.ad-content-grid,.ad-bottomgrid,.ad-audience-grid{min-width:0}
+@media(max-width:560px){
+  .ad-screen{grid-template-columns:minmax(72px,19%) minmax(0,1fr) !important}
+  .ad-sidebar{padding-left:6% !important;padding-right:6% !important}
+  .ad-navitem{gap:3px;padding-left:3px;padding-right:3px}
+  .ad-main{padding:3% 2.5% !important}
+}
+</style>
+</head>
+<body class="is-loading">
+<canvas id="click-canvas"></canvas>
+<canvas id="webgl-bg"></canvas>
+<div aria-hidden="true" class="cursor" id="cursor"><div class="cursor__inner"></div></div>
+<div class="preloader" id="preloader">
+<div class="preloader__inner">
+<div class="preloader__count"><span id="preloaderCount">0</span><i>%</i></div>
+<div class="preloader__bar"><span id="preloaderBar"></span></div>
+<div class="preloader__hint">Loading experience</div>
+</div>
+</div>
+
+<div class="contact-modal" id="contact-choice" aria-hidden="true" inert>
+  <div class="contact-modal__panel" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" aria-describedby="contact-modal-copy" tabindex="-1">
+    <button type="button" class="contact-modal__close" data-contact-close aria-label="Закрыть окно">×</button>
+    <div class="contact-modal__eyebrow">Связаться со мной</div>
+    <h2 class="contact-modal__title" id="contact-modal-title">Выбери удобный<br><span class="accent">способ связи</span></h2>
+    <p class="contact-modal__copy" id="contact-modal-copy">Напиши мне — обсудим задачу, сроки и детали будущего проекта.</p>
+    <div class="contact-modal__choices">
+      <a class="contact-choice" href="https://t.me/BellomorkanaI" target="_blank" rel="noopener noreferrer">
+        <span class="contact-choice__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m21 4-3.2 16-6.1-5.1-3.2 3 .5-5.1L19 6.1 7.1 11.9 3 10.5 21 4Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="contact-choice__text"><strong>Telegram</strong><small>@BellomorkanaI</small></span><span class="contact-choice__arrow"><svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="contact-choice" href="https://vk.ru/sndrmvssm" target="_blank" rel="noopener noreferrer">
+        <span class="contact-choice__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.2 7.2c.2 5.8 3 9.3 7.8 9.6h.8v-3.3c1.8.2 3.1 1.5 3.8 3.3h3.2c-.3-2.4-1.8-4.2-3.6-5.1 1.5-1 2.7-2.6 3-4.5h-3c-.3 1.8-1.7 3.5-3.4 3.7V7.2h-3v6.5c-1.8-.5-3.9-2.8-4-6.5H3.2Z"/></svg></span>
+        <span class="contact-choice__text"><strong>ВКонтакте</strong><small>Написать в личные сообщения</small></span><span class="contact-choice__arrow"><svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+    <p class="contact-modal__note">Откроется выбранный мессенджер в новой вкладке.</p>
+  </div>
+</div>
+
+<header class="site-header" id="header">
+<div class="container header__inner">
+<a class="logo" data-tab="home" href="#"><span class="logo__dot"></span>centner.club</a>
+<nav class="tabs">
+<button type="button" class="tab is-active" data-tab="home">Главная</button>
+<button type="button" class="tab" data-tab="services">Услуги</button>
+<button type="button" class="tab" data-tab="process">Процесс</button>
+<button type="button" class="tab" data-tab="faq">FAQ</button>
+</nav>
+<div class="status"><span class="status__dot"></span>Принимаю заказы</div>
+<a class="header__cta" href="#contact-choice" data-contact-open aria-haspopup="dialog" aria-controls="contact-choice">Написать</a>
+</div>
+</header>
+<main id="pages">
+<!-- ГЛАВНАЯ -->
+<section class="page is-active" data-page="home">
+<section class="hero" id="top">
+<div class="container hero__inner">
+<p class="eyebrow hero-fade"><span class="dot"></span>Принимаю заказы</p>
+<h1 class="hero__title">
+<span class="line" data-split="">FRONTEND</span>
+<span class="line line--accent" data-split="">DEVELOPER</span>
+</h1>
+<div class="hero__bottom">
+<p class="hero__text hero-fade">
+            Создаю сайты для бизнеса и специалистов: продумываю структуру, собираю выразительный интерфейс и довожу его до адаптивного запуска.
+            React, аккуратная реализация и внимание к деталям — от первого экрана до финального действия.
+          </p>
+<div class="hero__actions hero-fade">
+<a class="btn btn--primary" data-scroll="" href="#works">Смотреть работы <span class="arrow"><svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<button type="button" class="btn" data-tab="services">Услуги</button>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="about">
+<div class="container">
+<div class="section__head" data-reveal="">
+<span class="section__label">01 — Обо мне</span>
+<h2 class="section__title">Код, который<br/>не стыдно показать</h2>
+</div>
+<div class="about glass" data-reveal="">
+<div class="about__text">
+<p>Привет. Я — <strong>фронтенд-разработчик</strong>, который одинаково любит чистую архитектуру и красивую типографику. Превращаю макеты в живые интерфейсы, где анимация помогает, а не мешает.</p>
+<p>Основной стек — <strong>React / Next.js / TypeScript</strong>. Особое внимание уделяю структуре интерфейса, адаптивной реализации, производительности и качеству взаимодействий. Для выразительных визуальных решений использую анимации и WebGL-подходы.</p>
+<p>Люблю, когда сайт ощущается быстрым: 60 FPS, плавный скролл, никаких дёрганий. Это не магия — это привычка.</p>
+</div>
+<div class="about__stats">
+<div class="stat"><span class="stat__num">Новый взгляд</span><span class="stat__label">без шаблонов</span></div>
+<div class="stat"><span class="stat__num">Быстрый старт</span><span class="stat__label">вникаю в задачу за 1 день</span></div>
+<div class="stat"><span class="stat__num">1-2</span><span class="stat__label">проекта в работе</span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="works">
+<div class="container">
+<div class="section__head" data-reveal="">
+<span class="section__label">02 — Работы</span>
+<h2 class="section__title">Избранные проекты</h2><p style="max-width:720px;margin-top:16px;color:var(--muted);font-size:.95rem;line-height:1.7">Четыре авторских концепта цифровых продуктов. Внутри карточек — несколько экранов и пользовательских сценариев: от первого впечатления до ключевого действия. Это демонстрационные работы, а не клиентские запуски.</p>
+</div>
+<div class="works">
+<!-- 01 / N°FORM — концепт интернет-магазина -->
+<article class="work">
+<div class="work__media"><div aria-label="Галерея концепта Neon Commerce" class="project-gallery">
+<div class="project-slide is-active">
+<div class="mock-ui ec-screen mock-screen" lang="ru">
+<div class="ec-utility"><span>Бесплатная доставка от 100 €</span><span>Создано для движения каждый день · EU / EUR</span><span>Нужна помощь? Поддержка</span></div>
+<div class="ec-nav"><div class="ec-brand">N<span>°</span>FORM</div><div class="ec-navlinks"><span>НОВИНКИ</span><span>МУЖЧИНАМ</span><span>ЖЕНЩИНАМ</span><span>ЖУРНАЛ</span></div><div class="ec-actions"><span class="ec-icon">⌕</span><span aria-label="Добавить в избранное" class="ec-icon" role="button" tabindex="0">♡</span><span class="ec-bag">КОРЗИНА 02</span></div></div>
+<div class="ec-hero"><div class="ec-copy"><div class="ec-eyebrow">01 / КРОССОВКИ НА КАЖДЫЙ ДЕНЬ</div><div class="ec-title">ДВИГАЙСЯ<br/>БЕЗ<br/>ГРАНИЦ.</div><p class="ec-description">Созданы в ритме твоего дня. Лёгкая конструкция, продуманные детали и посадка, которая не подведёт.</p><span class="ec-primary">СМОТРЕТЬ КОЛЛЕКЦИЮ ↗</span><div class="ec-meta"><span>БЕСПЛАТНЫЙ ВОЗВРАТ</span><span>30 ДНЕЙ НА ТЕСТ</span></div></div><div class="ec-photo"><img alt="Студийная фотография спортивной обуви" loading="lazy" onerror="this.style.display='none'" src="https://craftsports.ca/cdn/shop/articles/Fika17-ShoeBreakdown-Thumbnail_413a754c-937f-44a5-83f1-c1db9a2d1282.jpg?v=1769619620"/><span class="ec-photo-note">FORM / КОЛЛЕКЦИЯ ДЛЯ БЕГА — 2025</span></div></div>
+<div class="ec-bottom"><div class="ec-feature"><div>01 / ЛЁГКОСТЬ<small>Амортизация при каждом шаге</small></div><b>↗</b></div><div class="ec-feature"><div>02 / ПОСАДКА НА КАЖДЫЙ ДЕНЬ<small>Естественная свобода движения</small></div><b>↗</b></div><div class="ec-feature"><div>03 / ОСОЗНАННЫЙ ДИЗАЙН<small>Меньше отходов — больше километров</small></div><b>↗</b></div></div>
+</div><span class="project-slide__label">01 / Главная и промо-витрина</span>
+</div>
+<div class="project-slide">
+<div class="mock-ui ec-catalog mock-screen" lang="ru">
+<div class="ec-pagehead"><div><div class="mock-kicker" style="color:#a74a57">МАГАЗИН / БЕГОВАЯ ЛИНЕЙКА</div><h3>Кроссовки для движения<span style="color:#d75b70">.</span></h3></div><div class="ec-filterline"><span>24 ТОВАРА</span><span>·</span><span>СОРТИРОВКА: ПОПУЛЯРНЫЕ ⌄</span></div></div>
+<div class="ec-catalog-layout"><aside class="ec-filters"><div class="ec-filter-group"><b>Категория</b><div class="ec-filter-option" role="button" tabindex="0"><span>Бег по асфальту</span><span>08</span></div><div class="ec-filter-option" role="button" tabindex="0"><span>На каждый день</span><span>10</span></div><div class="ec-filter-option" role="button" tabindex="0"><span>Аксессуары</span><span>06</span></div></div><div class="ec-filter-group"><b>Размер / EU</b><div class="ec-filter-option" role="button" tabindex="0"><span>39 — 42</span><span>＋</span></div><div class="ec-filter-option" role="button" tabindex="0"><span>43 — 46</span><span>＋</span></div></div><div class="ec-filter-group"><b>Цена</b><div class="ec-filter-option" role="button" tabindex="0"><span>€80 — €180</span><span>⌄</span></div><div style="height:3px;background:#d5d1c9;margin-top:8px"><i style="display:block;width:64%;height:3px;background:#252525"></i></div></div><div class="ec-filter-group"><b>Цвет</b><div style="display:flex;gap:5px;margin-top:6px"><i style="width:11px;height:11px;border-radius:50%;background:#292d2f"></i><i style="width:11px;height:11px;border-radius:50%;background:#d5c8b8"></i><i style="width:11px;height:11px;border-radius:50%;background:#a55c64"></i><i style="width:11px;height:11px;border-radius:50%;background:#d9d8d0"></i></div></div></aside>
+<div class="ec-products"><div class="ec-product"><div class="ec-product-img"><span class="ec-tag">ХИТ ПРОДАЖ</span><img alt="Модель кроссовок" loading="lazy" onerror="this.style.display='none'" src="https://craftsports.ca/cdn/shop/articles/Fika17-ShoeBreakdown-Thumbnail_413a754c-937f-44a5-83f1-c1db9a2d1282.jpg?v=1769619620"/></div><div class="ec-product-info"><span>КРОССОВКИ FORM 01</span><span>€129</span></div><div class="ec-product-sub">Облако / Мел · 4,9 ★ (128)</div></div><div class="ec-product"><div class="ec-product-img alt"><span class="ec-tag">НОВИНКА</span></div><div class="ec-product-info"><span>КРОССОВКИ FORM НА КАЖДЫЙ ДЕНЬ 02</span><span>€110</span></div><div class="ec-product-sub">Камень / Графит · 4,8 ★ (86)</div></div><div class="ec-product"><div class="ec-product-img dark"><span class="ec-tag">ЛИМИТИРОВАНО</span></div><div class="ec-product-info"><span>КРОССОВКИ FORM ДЛЯ ТРЕЙЛА 03</span><span>€149</span></div><div class="ec-product-sub">Чёрный / Мох · 4,9 ★ (64)</div></div></div></div>
+</div><span class="project-slide__label">02 / Каталог, фильтры и карточки товара</span>
+</div>
+<div class="project-slide">
+<div class="mock-ui ec-checkout mock-screen" lang="ru">
+<div class="ec-check-head"><div class="ec-brand">N<span>°</span>FORM</div><div class="ec-progress"><b>01 КОРЗИНА</b><span>—</span><span>02 ДАННЫЕ</span><span>—</span><span>03 ОПЛАТА</span></div><span class="mock-small" style="color:#85837c">⌑ ЗАЩИЩЕНО SSL</span></div>
+<div class="ec-check-grid"><div><div class="mock-kicker" style="color:#a74a57">ОФОРМЛЕНИЕ / ДАННЫЕ ДОСТАВКИ</div><div class="ec-formtitle">Остался последний шаг.</div><div class="ec-formrow"><div class="ec-field"><label>ИМЯ</label><div class="ec-input">Alex</div></div><div class="ec-field"><label>ФАМИЛИЯ</label><div class="ec-input">Meyer</div></div></div><div class="ec-field"><label>ЭЛЕКТРОННАЯ ПОЧТА</label><div class="ec-input">alex.meyer@example.com</div></div><div class="ec-field"><label>АДРЕС ДОСТАВКИ</label><div class="ec-input">Friedrichstraße 14, Berlin ⌄</div></div><div class="ec-formrow"><div class="ec-field"><label>ИНДЕКС</label><div class="ec-input">10117</div></div><div class="ec-field"><label>ТЕЛЕФОН</label><div class="ec-input">+49 30 1234 5678</div></div></div><div class="mock-kicker" style="margin-top:5px;color:#8a8982">СПОСОБ ОПЛАТЫ</div><div class="ec-paymethod"><div aria-checked="true" class="ec-pay active" role="radio" tabindex="0">◉ Банковская карта</div><div aria-checked="false" class="ec-pay" role="radio" tabindex="0">◯ PayPal</div><div aria-checked="false" class="ec-pay" role="radio" tabindex="0">◯ Apple Pay</div></div></div>
+<aside class="ec-summary"><h4>Ваш заказ <span style="float:right;color:#888;font-weight:500">2 товара</span></h4><div class="ec-summary-item"><div class="ec-summary-thumb"><img alt="Кроссовки" loading="lazy" onerror="this.style.display='none'" src="https://craftsports.ca/cdn/shop/articles/Fika17-ShoeBreakdown-Thumbnail_413a754c-937f-44a5-83f1-c1db9a2d1282.jpg?v=1769619620"/></div><div><div class="ec-summary-name">КРОССОВКИ FORM 01</div><div class="ec-summary-desc">Облако / Мел · размер 42 · 1 шт.</div></div><b class="mock-small" style="margin-left:auto">€129</b></div><div class="ec-summary-item"><div class="ec-summary-thumb" style="background:linear-gradient(135deg,#404644,#9ba096)"></div><div><div class="ec-summary-name">СПОРТИВНЫЕ НОСКИ</div><div class="ec-summary-desc">Графит · размер M · 1 шт.</div></div><b class="mock-small" style="margin-left:auto">€18</b></div><div style="font-size:clamp(5px,.5vw,7px);color:#777;margin-top:9px;display:flex;justify-content:space-between"><span>Промежуточный итог</span><b>€147.00</b></div><div style="font-size:clamp(5px,.5vw,7px);color:#777;margin-top:6px;display:flex;justify-content:space-between"><span>Доставка</span><b>БЕСПЛАТНО</b></div><div class="ec-total"><span>ИТОГО</span><b>€147.00</b></div><div class="ec-placeorder">ПОДТВЕРДИТЬ ЗАКАЗ →</div><div style="font-size:clamp(5px,.46vw,7px);color:#8b8981;text-align:center;margin-top:7px">Возврат в течение 30 дней · Безопасная оплата</div></aside></div>
+</div><span class="project-slide__label">03 / Корзина и оформление заказа</span>
+</div>
+<div class="project-gallery__nav"><div class="project-gallery__dots"><button type="button" aria-label="Экран 1" class="project-gallery__dot is-active"></button><button type="button" aria-label="Экран 2" class="project-gallery__dot"></button><button type="button" aria-label="Экран 3" class="project-gallery__dot"></button></div><button type="button" aria-label="Предыдущий экран" class="project-gallery__btn" data-gallery-prev="">‹</button><button type="button" aria-label="Следующий экран" class="project-gallery__btn" data-gallery-next="">›</button></div>
+</div><span class="work__num">01</span></div>
+<div class="work__body"><span class="work__concept">Авторский концепт · не клиентский запуск</span><div class="work__top"><h3 class="work__title">Neon Commerce</h3><span class="work__year">2025</span></div><p class="work__desc">Концепт интернет-магазина спортивной обуви. Задача — показать цельный путь покупателя: промо-витрина, поиск товара, фильтрация каталога, корзина и понятное оформление заказа.</p><div class="work__tags"><span>Концепт</span><span>E-commerce UX</span><span>Checkout flow</span></div></div>
+</article>
+<!-- 02 / AURORA — SaaS analytics -->
+<article class="work">
+<div class="work__media"><div aria-label="Галерея концепта Aurora Dashboard" class="project-gallery">
+<div class="project-slide is-active"><div class="mock-ui ad-screen mock-screen" lang="ru">
+<aside class="ad-sidebar"><div class="ad-logo">aurora<span>.</span></div><div class="ad-workspace">▣ Студия «Северная звезда» ⌄</div><div class="ad-navlabel">РАБОЧАЯ ОБЛАСТЬ</div><div class="ad-navitem active"><span class="ad-navicon">◈</span>Обзор</div><div class="ad-navitem"><span class="ad-navicon">▥</span>Аналитика</div><div class="ad-navitem"><span class="ad-navicon">◷</span>Отчёты</div><div class="ad-navitem"><span class="ad-navicon">◎</span>Аудитория</div><div class="ad-navlabel">УПРАВЛЕНИЕ</div><div class="ad-navitem"><span class="ad-navicon">⌁</span>Интеграции</div><div class="ad-navitem"><span class="ad-navicon">⚙</span>Настройки</div><div class="ad-sidebottom">● Все системы работают<br/><span style="color:#6d7890">Тариф / Рост · осталось 12 дней</span></div></aside>
+<div class="ad-main"><div class="ad-topbar"><span class="ad-breadcrumb">Рабочая область / Обзор</span><div class="ad-top-actions"><span class="ad-search">⌕ Поиск по панели...</span><span>◷</span><span>♧</span><div class="ad-avatar">АМ</div></div></div><div class="ad-heading"><div><h3>Доброе утро, Алексей</h3><p>Главные показатели вашего проекта на сегодня.</p></div><span class="ad-date">За последние 30 дней ⌄</span></div>
+<div class="ad-kpis"><div class="ad-kpi"><div class="ad-kpi-label">ОБЩАЯ ВЫРУЧКА <svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></div><strong>4 829 400 ₽</strong><div class="ad-kpi-foot">↗ 12.8% <span>к прошлому месяцу</span></div></div><div class="ad-kpi"><div class="ad-kpi-label">АКТИВНЫЕ ПОЛЬЗОВАТЕЛИ <span>◉</span></div><strong>8,549</strong><div class="ad-kpi-foot">↗ 8.2% <span>к прошлому месяцу</span></div></div><div class="ad-kpi"><div class="ad-kpi-label">КОНВЕРСИЯ <span>⌁</span></div><strong>4.82%</strong><div class="ad-kpi-foot">↗ 2.4% <span>к прошлому месяцу</span></div></div><div class="ad-kpi"><div class="ad-kpi-label">СРЕДНИЙ ЧЕК <span>◇</span></div><strong>8 640 ₽</strong><div class="ad-kpi-foot">↗ 5.1% <span>к прошлому месяцу</span></div></div></div>
+<div class="ad-content-grid"><div class="ad-panel"><div class="ad-panel-head"><b>Динамика выручки</b><span>По дням ⌄</span></div><svg class="ad-chart" preserveaspectratio="none" viewbox="0 0 500 130"><defs><lineargradient id="aurRevenueFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#897cf0" stop-opacity=".24"></stop><stop offset="1" stop-color="#897cf0" stop-opacity="0"></stop></lineargradient></defs><g stroke="#edf0f6" stroke-width="1"><path d="M0 15H500M0 48H500M0 81H500M0 114H500"></path></g><g fill="#a5acba" font-size="8"><text x="2" y="12">1,2 млн ₽</text><text x="2" y="45">800 тыс. ₽</text><text x="2" y="78">400 тыс. ₽</text><text x="2" y="111">0 ₽</text></g><path d="M0 101 C25 95 34 82 58 87 S97 75 118 81 S151 51 177 64 S210 70 238 48 S281 58 305 43 S340 29 365 38 S403 18 426 26 S466 15 500 7 L500 125 L0 125Z" fill="url(#aurRevenueFill)"></path><path d="M0 101 C25 95 34 82 58 87 S97 75 118 81 S151 51 177 64 S210 70 238 48 S281 58 305 43 S340 29 365 38 S403 18 426 26 S466 15 500 7" fill="none" stroke="#8879ed" stroke-width="2.4"></path><g fill="#a5acba" font-size="8"><text x="0" y="128">01 ОКТ</text><text x="120" y="128">08 ОКТ</text><text x="240" y="128">15 ОКТ</text><text x="360" y="128">22 ОКТ</text><text x="460" y="128">30 ОКТ</text></g></svg><div class="ad-legend"><span><i></i>Выручка</span><span><i style="background:#c5bdfb"></i>Предыдущий период</span></div></div><div class="ad-panel"><div class="ad-panel-head"><b>Каналы привлечения</b><span>Сеансы</span></div><div class="ad-channel"><strong>Поисковые системы</strong><div class="ad-meter"><i style="width:48%"></i></div><b>48%</b></div><div class="ad-channel"><strong>Прямые переходы</strong><div class="ad-meter"><i style="width:32%"></i></div><b>32%</b></div><div class="ad-channel"><strong>Соцсети</strong><div class="ad-meter"><i style="width:14%"></i></div><b>14%</b></div><div class="ad-channel"><strong>Переходы по ссылкам</strong><div class="ad-meter"><i style="width:6%"></i></div><b>6%</b></div><div style="margin-top:8px;padding:7px;background:#f6f5ff;border-radius:4px;font-size:clamp(5px,.48vw,7px);color:#77709d">Главный канал вырос <b style="color:#6559be">+18.4%</b> за этот период.</div></div></div>
+<div class="ad-bottomgrid"><div class="ad-panel"><div class="ad-panel-head"><b>Последние операции</b><span>Все операции →</span></div><table class="ad-table"><thead><tr><th>КЛИЕНТ</th><th>ДАТА</th><th>СУММА</th><th>СТАТУС</th></tr></thead><tbody><tr><td>Анна Смирнова</td><td>24 окт</td><td>24 000 ₽</td><td><span class="ad-status">Оплачен</span></td></tr><tr><td>Илья Волков</td><td>23 окт</td><td>12 850 ₽</td><td><span class="ad-status">Оплачен</span></td></tr><tr><td>Мария Орлова</td><td>22 окт</td><td>8 600 ₽</td><td><span class="ad-status">Оплачен</span></td></tr></tbody></table></div><div class="ad-panel"><div class="ad-panel-head"><b>Состав аудитории</b><span>Обновлено сейчас</span></div><div style="display:flex;align-items:center;gap:11px"><div class="ad-donut"></div><div style="font-size:clamp(5px,.5vw,7px);color:#81899a;line-height:1.9">Вернувшиеся <b style="color:#3d4353">64%</b><br/>Новые <b style="color:#3d4353">36%</b><br/><span style="color:#26a17b">+5.6%</span> удержание</div></div></div></div>
+</div>
+</div><span class="project-slide__label">01 / Главная: ключевые показатели</span></div>
+<div class="project-slide"><div class="mock-ui ad-screen mock-screen" lang="ru"><aside class="ad-sidebar"><div class="ad-logo">aurora<span>.</span></div><div class="ad-workspace">▣ Студия «Северная звезда» ⌄</div><div class="ad-navlabel">РАБОЧАЯ ОБЛАСТЬ</div><div class="ad-navitem"><span class="ad-navicon">◈</span>Обзор</div><div class="ad-navitem active"><span class="ad-navicon">▥</span>Аналитика</div><div class="ad-navitem"><span class="ad-navicon">◷</span>Отчёты</div><div class="ad-navitem"><span class="ad-navicon">◎</span>Аудитория</div><div class="ad-navlabel">УПРАВЛЕНИЕ</div><div class="ad-navitem"><span class="ad-navicon">⌁</span>Интеграции</div><div class="ad-navitem"><span class="ad-navicon">⚙</span>Настройки</div><div class="ad-sidebottom">● Все системы работают</div></aside><div class="ad-main"><div class="ad-topbar"><span class="ad-breadcrumb">Рабочая область / Аналитика / Аудитория</span><div class="ad-top-actions"><span class="ad-search">⌕ Поиск</span><div class="ad-avatar">АМ</div></div></div><div class="ad-heading"><div><h3>Аналитика аудитории</h3><p>Изучайте, кто посещает сайт, откуда приходят пользователи и что они делают.</p></div><span class="ad-date">1–30 октября 2025 ⌄</span></div><div class="ad-kpis"><div class="ad-kpi"><div class="ad-kpi-label">НОВЫЕ ПОСЕТИТЕЛИ</div><strong>6,204</strong><div class="ad-kpi-foot">↗ 18.2% <span>к прошлому периоду</span></div></div><div class="ad-kpi"><div class="ad-kpi-label">ВЕРНУВШИЕСЯ</div><strong>2,345</strong><div class="ad-kpi-foot">↗ 6.4% <span>к прошлому периоду</span></div></div><div class="ad-kpi"><div class="ad-kpi-label">СРЕДНЯЯ СЕССИЯ</div><strong>04:32</strong><div class="ad-kpi-foot">↗ 00:18 <span>к прошлому периоду</span></div></div><div class="ad-kpi"><div class="ad-kpi-label">ОТКАЗЫ</div><strong>28.6%</strong><div class="ad-kpi-foot">↘ 3.2% <span>к прошлому периоду</span></div></div></div><div class="ad-audience-grid"><div class="ad-panel"><div class="ad-panel-head"><b>Посетители по дням</b><span>За последние 14 дней ⌄</span></div><svg class="ad-chart" preserveaspectratio="none" viewbox="0 0 500 140"><g stroke="#edf0f6"><path d="M0 20H500M0 55H500M0 90H500M0 125H500"></path></g><g fill="#978bf2"><rect height="62" rx="3" width="19" x="12" y="63"></rect><rect height="78" rx="3" width="19" x="47" y="47"></rect><rect height="68" rx="3" width="19" x="82" y="57"></rect><rect height="90" rx="3" width="19" x="117" y="35"></rect><rect height="76" rx="3" width="19" x="152" y="49"></rect><rect height="104" rx="3" width="19" x="187" y="21"></rect><rect height="85" rx="3" width="19" x="222" y="40"></rect><rect height="96" rx="3" width="19" x="257" y="29"></rect><rect height="74" rx="3" width="19" x="292" y="51"></rect><rect height="107" rx="3" width="19" x="327" y="18"></rect><rect height="89" rx="3" width="19" x="362" y="36"></rect><rect height="112" rx="3" width="19" x="397" y="13"></rect><rect height="96" rx="3" width="19" x="432" y="29"></rect><rect height="117" rx="3" width="19" x="467" y="8"></rect></g><g fill="#a4aaba" font-size="9"><text x="8" y="138">01</text><text x="110" y="138">04</text><text x="215" y="138">07</text><text x="320" y="138">10</text><text x="425" y="138">13</text></g></svg><div class="ad-legend"><span><i></i>Уникальные посетители</span></div><div class="ad-report-summary"><div class="ad-report-card"><small>ПОПУЛЯРНАЯ СТРАНИЦА ВХОДА</small><b>/catalog/krossovki</b></div><div class="ad-report-card"><small>СТРАНИЦ ЗА СЕССИЮ</small><b>3,8 страницы</b></div></div></div><div class="ad-panel"><div class="ad-panel-head"><b>Устройства посетителей</b><span>По числу сеансов</span></div><div class="ad-donut" style="width:104px;height:104px;background:conic-gradient(#8678ed 0 54%,#b9afff 54% 84%,#e4e0ff 84% 100%)"></div><div class="ad-legendlist"><span>● Компьютеры 54%</span><span style="color:#aaa0ed">● Смартфоны 30%</span><span style="color:#c6c1e9">● Планшеты 16%</span></div><div style="border-top:1px solid #eff0f5;margin-top:12px;padding-top:9px;font-size:clamp(5px,.5vw,7px);color:#858c9d;display:flex;justify-content:space-between"><span>Вернувшиеся посетители</span><b style="color:#33394b">27.4%</b></div></div></div></div></div><span class="project-slide__label">02 / Аудитория и сегментация</span></div>
+<div class="project-slide"><div class="mock-ui ad-screen mock-screen" lang="ru"><aside class="ad-sidebar"><div class="ad-logo">aurora<span>.</span></div><div class="ad-workspace">▣ Студия «Северная звезда» ⌄</div><div class="ad-navlabel">РАБОЧАЯ ОБЛАСТЬ</div><div class="ad-navitem"><span class="ad-navicon">◈</span>Обзор</div><div class="ad-navitem"><span class="ad-navicon">▥</span>Аналитика</div><div class="ad-navitem active"><span class="ad-navicon">◷</span>Отчёты</div><div class="ad-navitem"><span class="ad-navicon">◎</span>Аудитория</div><div class="ad-navlabel">УПРАВЛЕНИЕ</div><div class="ad-navitem"><span class="ad-navicon">⌁</span>Интеграции</div><div class="ad-navitem"><span class="ad-navicon">⚙</span>Настройки</div><div class="ad-sidebottom">● Все системы работают</div></aside><div class="ad-main"><div class="ad-topbar"><span class="ad-breadcrumb">Рабочая область / Отчёты / За месяц</span><div class="ad-top-actions"><span class="ad-search">↧ Скачать PDF</span><div class="ad-avatar">АМ</div></div></div><div class="ad-heading"><div><h3>Результаты за месяц</h3><p>1–30 октября 2025 года</p></div><span class="ad-date">Сравнить: прошлый месяц ⌄</span></div><div class="ad-report-summary"><div class="ad-report-card"><small>ЧИСТАЯ ВЫРУЧКА</small><b>4 829 400 ₽ <span style="font-size:7px;color:#209b77">↗ 12.8%</span></b></div><div class="ad-report-card"><small>НОВЫЕ КЛИЕНТЫ</small><b>1,842 <span style="font-size:7px;color:#209b77">↗ 9.1%</span></b></div></div><div class="ad-panel" style="margin-bottom:8px"><div class="ad-panel-head"><b>Краткий итог</b><span>Сформировано 31 октября, 09:42</span></div><p style="font-size:clamp(6px,.57vw,8px);line-height:1.6;color:#747c8e">Выручка выросла на 12,8% по сравнению с прошлым периодом. Поисковые системы остались главным каналом привлечения, а доход от постоянных клиентов растёт уже третий месяц подряд.</p><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:9px"><div style="padding:7px;background:#f6f5ff;border-radius:4px"><div class="mock-small" style="color:#8b83bf">ЛУЧШИЙ КАНАЛ</div><b class="mock-small">Поиск · 48%</b></div><div style="padding:7px;background:#f6f5ff;border-radius:4px"><div class="mock-small" style="color:#8b83bf">ОСНОВНОЙ РЕГИОН</div><b class="mock-small">Россия</b></div><div style="padding:7px;background:#f6f5ff;border-radius:4px"><div class="mock-small" style="color:#8b83bf">УДЕРЖАНИЕ</div><b class="mock-small">82.4%</b></div></div></div><div class="ad-panel"><div class="ad-panel-head"><b>История отчётов</b><span>Все отчёты →</span></div><table class="ad-table"><thead><tr><th>ОТЧЁТ</th><th>ПЕРИОД</th><th>ОТВЕТСТВЕННЫЙ</th><th>СТАТУС</th></tr></thead><tbody><tr><td>Результаты за октябрь</td><td>Октябрь 2025</td><td>Алексей Морозов</td><td><span class="ad-status">Готов</span></td></tr><tr><td>Результаты за сентябрь</td><td>Сентябрь 2025</td><td>Алексей Морозов</td><td><span class="ad-status">Готов</span></td></tr><tr><td>Итоги третьего квартала</td><td>Июль — сентябрь</td><td>Система</td><td><span class="ad-status">Готов</span></td></tr></tbody></table></div></div></div><span class="project-slide__label">03 / Отчёты и история экспорта</span></div>
+<div class="project-gallery__nav"><div class="project-gallery__dots"><button type="button" aria-label="Экран 1" class="project-gallery__dot is-active"></button><button type="button" aria-label="Экран 2" class="project-gallery__dot"></button><button type="button" aria-label="Экран 3" class="project-gallery__dot"></button></div><button type="button" aria-label="Предыдущий экран" class="project-gallery__btn" data-gallery-prev="">‹</button><button type="button" aria-label="Следующий экран" class="project-gallery__btn" data-gallery-next="">›</button></div>
+</div><span class="work__num">02</span></div>
+<div class="work__body"><span class="work__concept">Авторский концепт · не клиентский запуск</span><div class="work__top"><h3 class="work__title">Aurora Dashboard</h3><span class="work__year">2024</span></div><p class="work__desc">Концепт аналитической панели для команды. Задача — собрать ключевые показатели, динамику, источники трафика и отчёты в единую систему, которую легко считывать.</p><div class="work__tags"><span>Концепт</span><span>Dashboard UI</span><span>Data visualization</span></div></div>
+</article>
+<!-- 03 / KINETIK — creative studio -->
+<article class="work">
+<div class="work__media"><div aria-label="Галерея концепта Studio Kinetik" class="project-gallery">
+<div class="project-slide is-active"><div class="mock-ui sk-screen mock-screen" lang="ru"><div class="sk-top"><div class="sk-brand">KINETIK<span>®</span></div><div class="sk-nav"><span>РАБОТЫ</span><span>СТУДИЯ</span><span>ЖУРНАЛ</span><span>КОНТАКТЫ</span></div><span class="sk-contact">ОБСУДИТЬ ПРОЕКТ ↗</span></div><div class="sk-hero"><div class="sk-copy"><div class="sk-index">НЕЗАВИСИМАЯ ЦИФРОВАЯ СТУДИЯ / С 2019 ГОДА</div><div class="sk-title">ИДЕИ<br/>ПРИОБРЕТАЮТ<br/><em>ФОРМУ.</em></div><p class="sk-desc">Создаём цифровые продукты на стыке дизайна, технологий и культуры.</p><span class="sk-link">ПОЗНАКОМИТЬСЯ С ПОДХОДОМ ↗</span></div><div class="sk-art"><img alt="Архитектурная композиция" class="sk-art-image" loading="lazy" onerror="this.style.display='none'" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/><div class="sk-art-shape"></div><div class="sk-art-ring"></div><span class="sk-art-label">ИССЛЕДОВАНИЕ ФОРМЫ / ЦИФРОВОЙ ОБЪЕКТ 001</span></div></div><div class="sk-foot"><span>Стратегия · Дизайн · Разработка</span><span>Прокрутите, чтобы изучить ↓</span><span>Избранные проекты / 2025</span></div></div><span class="project-slide__label">01 / Главная и визуальная концепция</span></div>
+<div class="project-slide"><div class="mock-ui sk-work-screen mock-screen" lang="ru"><div class="sk-work-head"><div><div class="sk-index">НЕБОЛЬШАЯ ПОДБОРКА / 2025</div><h3>Избранные проекты<span style="color:#788c61">.</span></h3></div><span class="mock-small" style="color:#777d70">ВСЕ ПРОЕКТЫ ↗</span></div><div class="sk-work-grid"><div class="sk-work-tile"><img alt="Современная архитектура" loading="lazy" onerror="this.style.display='none'" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/><span class="sk-tile-title">01 / ОБЪЕКТЫ В ДВИЖЕНИИ</span></div><div class="sk-work-tile"><div class="sk-tile-shape"></div><span class="sk-tile-title">02 / ИССЛЕДОВАНИЕ МАТЕРИАЛОВ</span></div><div class="sk-work-tile"><div class="sk-tile-shape" style="transform:rotateX(55deg) rotate(34deg);border-radius:12%"></div><span class="sk-tile-title">03 / ЦИФРОВЫЕ ПРОСТРАНСТВА</span></div></div><div class="sk-foot" style="padding:0;margin-top:2%"><span>Показано 3 из 12 проектов</span><span aria-label="Изменить фильтр проектов" class="sk-filter-control" role="button" tabindex="0">Фильтр: Все направления ⌄</span></div></div><span class="project-slide__label">02 / Сетка проектов и фильтрация</span></div>
+<div class="project-slide"><div class="mock-ui sk-case mock-screen" lang="ru"><div class="sk-case-visual"><img alt="Архитектурный арт-объект" loading="lazy" onerror="this.style.display='none'" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/><div class="sk-tile-shape" style="inset:25% 20%"></div></div><div class="sk-case-copy"><div class="sk-index">ИЗБРАННЫЙ КЕЙС / 2025</div><h3>Объекты<br/>в движении.</h3><p>Цифровая витрина для дизайн-студии. Сдержанная визуальная система сочетается с адаптивным портфолио и выразительной анимацией.</p><div class="sk-spec"><div><span>НАПРАВЛЕНИЕ</span><b>Цифровой продукт</b></div><div><span>РОЛЬ</span><b>Дизайн и разработка</b></div><div><span>ТЕХНОЛОГИИ</span><b>Three.js / GSAP</b></div><div><span>СРОК РЕАЛИЗАЦИИ</span><b>II КВАРТАЛ / 2025</b></div></div><span class="sk-link">СЛЕДУЮЩИЙ ПРОЕКТ ↗</span></div></div><span class="project-slide__label">03 / Детальная страница кейса</span></div>
+<div class="project-gallery__nav"><div class="project-gallery__dots"><button type="button" aria-label="Экран 1" class="project-gallery__dot is-active"></button><button type="button" aria-label="Экран 2" class="project-gallery__dot"></button><button type="button" aria-label="Экран 3" class="project-gallery__dot"></button></div><button type="button" aria-label="Предыдущий экран" class="project-gallery__btn" data-gallery-prev="">‹</button><button type="button" aria-label="Следующий экран" class="project-gallery__btn" data-gallery-next="">›</button></div>
+</div><span class="work__num">03</span></div>
+<div class="work__body"><span class="work__concept">Авторский концепт · не клиентский запуск</span><div class="work__top"><h3 class="work__title">Studio Kinetik</h3><span class="work__year">2025</span></div><p class="work__desc">Концепт сайта креативной студии. Задача — выразительно представить характер бренда, показать портфолио и провести посетителя от визуального знакомства к просмотру кейсов.</p><div class="work__tags"><span>Концепт</span><span>Motion direction</span><span>WebGL-визуал</span></div></div>
+</article>
+<!-- 04 / PULSE — fitness platform -->
+<article class="work">
+<div class="work__media"><div aria-label="Галерея концепта Pulse Fitness" class="project-gallery">
+<div class="project-slide is-active"><div class="mock-ui pf-screen mock-screen" lang="ru"><div class="pf-nav"><div class="pf-brand">PULSE<span>.</span></div><div class="pf-navlinks"><span>ТРЕНИРОВКИ</span><span>ПРОГРАММЫ</span><span>МЕТОДИКА</span><span>СООБЩЕСТВО</span></div><span class="pf-member">ЛИЧНЫЙ КАБИНЕТ ↗</span></div><div class="pf-hero"><div class="pf-hero-copy"><div class="pf-eyebrow">ТРЕНИРУЙСЯ С ЦЕЛЬЮ / 2025</div><div class="pf-title">СОЗДАН<br/>ТВОИМ<br/>УСИЛИЕМ.</div><p class="pf-description">Системные тренировки, заметный прогресс и поддержка тренера, которые впишутся в твой ритм жизни.</p><span class="pf-cta">ПОДОБРАТЬ ПРОГРАММУ →</span></div><div class="pf-photo"><img alt="Тренировка спортсмена в зале" loading="lazy" onerror="this.style.display='none'" src="https://images.unsplash.com/photo-1646072507379-c6c9dca7de0c?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"/><span class="pf-photo-tag">БЕЗ КОРОТКИХ ПУТЕЙ / ТОЛЬКО СИСТЕМА</span></div></div><div class="pf-bottom"><div class="pf-stat">01 / СИЛА<small>Развивай силу по плану</small></div><div class="pf-stat">02 / ВЫНОСЛИВОСТЬ<small>Становись выносливее каждую неделю</small></div><div class="pf-stat">03 / ВОССТАНОВЛЕНИЕ<small>Тренируйся эффективнее, а не больше</small></div></div></div><span class="project-slide__label">01 / Главная и направления</span></div>
+<div class="project-slide"><div class="mock-ui pf-programs mock-screen" lang="ru"><div class="pf-program-head"><div><div class="pf-eyebrow">МЕТОД PULSE / ПРОГРАММЫ</div><h3>Найди свой ритм<span style="color:#df5038">.</span></h3></div><span class="mock-small" style="color:#858980">ВСЕ ПРОГРАММЫ ↗</span></div><div class="pf-programs-grid"><div class="pf-program"><div class="pf-program-visual"><span class="pf-program-number">01 / 8 НЕДЕЛЬ</span></div><div class="pf-program-body"><h4>СИЛА / БАЗА</h4><p>Развивай силу с помощью базовых упражнений и грамотно выстроенного восстановления.</p><div class="pf-program-meta"><span>4 ДНЯ / НЕДЕЛЮ</span><b>→</b></div></div></div><div class="pf-program"><div class="pf-program-visual"><span class="pf-program-number">02 / 6 НЕДЕЛЬ</span></div><div class="pf-program-body"><h4>МОБИЛЬНОСТЬ / РАСТЯЖКА</h4><p>Улучшай подвижность, контроль корпуса и свободу движений.</p><div class="pf-program-meta"><span>3 ДНЯ / НЕДЕЛЮ</span><b>→</b></div></div></div><div class="pf-program"><div class="pf-program-visual"><span class="pf-program-number">03 / 10 НЕДЕЛЬ</span></div><div class="pf-program-body"><h4>ВЫНОСЛИВОСТЬ / ФОРМА</h4><p>Развивай выносливость с помощью интервальных и равномерных нагрузок.</p><div class="pf-program-meta"><span>5 ДНЕЙ / НЕДЕЛЮ</span><b>→</b></div></div></div></div></div><span class="project-slide__label">02 / Каталог программ и планы занятий</span></div>
+<div class="project-slide"><div class="mock-ui pf-dashboard mock-screen" lang="ru"><div class="pf-dashboard-top"><div><div class="pf-brand">PULSE<span>.</span></div><div class="mock-kicker" style="color:#858980;margin-top:3px">ЛИЧНЫЙ КАБИНЕТ / ОБЗОР</div></div><div class="pf-user"><span>Доброе утро, Алексей</span><span class="pf-user-avatar">А</span></div></div><div class="pf-dashboard-grid"><div class="pf-dash-left"><div class="pf-progress-card"><div class="pf-progress-head"><span>ПРОГРЕСС ЗА НЕДЕЛЮ</span><span style="color:#df5038">75%</span></div><div class="pf-progress-value">12<span style="color:#df5038"> / 16</span></div><div class="pf-progress-track"><i></i></div><div class="pf-week"><div aria-label="День тренировочной недели" class="pf-day done" role="button" tabindex="0">ПН<i>✓</i></div><div aria-label="День тренировочной недели" class="pf-day done" role="button" tabindex="0">ВТ<i>✓</i></div><div aria-label="День тренировочной недели" class="pf-day" role="button" tabindex="0">СР<i>·</i></div><div aria-label="День тренировочной недели" class="pf-day done" role="button" tabindex="0">ЧТ<i>✓</i></div><div aria-label="День тренировочной недели" class="pf-day done" role="button" tabindex="0">ПТ<i>✓</i></div><div aria-label="День тренировочной недели" class="pf-day" role="button" tabindex="0">СБ<i>·</i></div><div aria-label="День тренировочной недели" class="pf-day" role="button" tabindex="0">ВС<i>·</i></div></div></div><div class="pf-next"><div><small>СЛЕДУЮЩАЯ ТРЕНИРОВКА / СЕГОДНЯ, 18:30</small><b>ВСЁ ТЕЛО · 35 МИН</b></div><span class="pf-next-cta">НАЧАТЬ ТРЕНИРОВКУ →</span></div></div><div class="pf-dash-right"><div class="pf-activity-title"><span>Активность за неделю</span><span style="color:#969b92;font-weight:500">Эта неделя</span></div><div class="pf-bars"><div class="pf-bar-col"><i style="height:45%"></i>ПН</div><div class="pf-bar-col"><i style="height:74%"></i>ВТ</div><div class="pf-bar-col"><i style="height:36%"></i>СР</div><div class="pf-bar-col"><i style="height:86%"></i>ЧТ</div><div class="pf-bar-col"><i style="height:65%"></i>ПТ</div><div class="pf-bar-col"><i style="height:24%"></i>СБ</div><div class="pf-bar-col"><i style="height:15%"></i>ВС</div></div><div style="font-size:clamp(5px,.48vw,7px);font-weight:850;margin-top:9px">ПОСЛЕДНИЕ ТРЕНИРОВКИ</div><div class="pf-activity-row"><span>Силовая тренировка · 42 мин</span><b>Сегодня</b></div><div class="pf-activity-row"><span>Растяжка и мобильность · 18 мин</span><b>Вчера</b></div><div class="pf-activity-row"><span>Интервальный бег · 5,2 км</span><b>Вт</b></div></div></div></div><span class="project-slide__label">03 / Личный кабинет и прогресс</span></div>
+<div class="project-gallery__nav"><div class="project-gallery__dots"><button type="button" aria-label="Экран 1" class="project-gallery__dot is-active"></button><button type="button" aria-label="Экран 2" class="project-gallery__dot"></button><button type="button" aria-label="Экран 3" class="project-gallery__dot"></button></div><button type="button" aria-label="Предыдущий экран" class="project-gallery__btn" data-gallery-prev="">‹</button><button type="button" aria-label="Следующий экран" class="project-gallery__btn" data-gallery-next="">›</button></div>
+</div><span class="work__num">04</span></div>
+<div class="work__body"><span class="work__concept">Авторский концепт · не клиентский запуск</span><div class="work__top"><h3 class="work__title">Pulse Fitness</h3><span class="work__year">2024</span></div><p class="work__desc">Концепт фитнес-платформы. Задача — объединить подбор программ, расписание, личный кабинет и визуализацию прогресса в одном понятном пользовательском сценарии.</p><div class="work__tags"><span>Концепт</span><span>Fitness UX</span><span>Личный кабинет</span></div></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="brief-section" id="project-brief">
+  <div class="container brief-shell">
+    <div class="brief-intro" data-reveal>
+      <div class="brief-kicker">Начнём с идеи</div>
+      <h2 class="brief-title">Соберём<br><span class="accent">ваш проект</span><br>по деталям.</h2>
+      <p>Ответьте на несколько коротких вопросов — я пойму задачу, подготовлюсь к разговору и смогу точнее оценить объём работы.</p>
+      <div class="brief-meta"><span><i></i> 1–2 минуты</span><span><i></i> Без обязательств</span><span><i></i> Ответ лично от меня</span></div>
+    </div>
+    <div class="brief-card" id="projectBrief">
+      <div id="briefWizard">
+        <div class="brief-top"><span class="brief-step-label" id="briefStepLabel">Шаг 01 / 04</span><div class="brief-progress" aria-label="Прогресс брифа"><span class="is-active"></span><span></span><span></span><span></span></div></div>
+        <div class="brief-pane" id="briefPane">
+          <h3 class="brief-question" id="briefQuestion">Какой сайт вам нужен?</h3>
+          <p class="brief-hint" id="briefHint">Выберите направление — от этого будет зависеть структура и подход к разработке.</p>
+          <div class="brief-options" id="briefOptions"></div>
+          <div class="brief-error" id="briefError" role="status" aria-live="polite"></div>
+          <div class="brief-nav"><button class="brief-nav__back" id="briefBack" type="button" disabled><svg class="ui-arrow ui-arrow--left" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg> Назад</button><button class="brief-nav__next" id="briefNext" type="button" disabled>Далее <svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        </div>
+      </div>
+      <div class="brief-success" id="briefSuccess" aria-live="polite">
+        <div class="brief-success__mark">✓</div><h3>Бриф готов.</h3><p>Выберите удобный мессенджер. Я получу ваши ответы и смогу предметно обсудить проект.</p>
+        <div class="brief-summary" id="briefSummary"></div>
+        <div class="brief-send-actions"><button class="brief-nav__next" id="briefSend" type="button">Отправить в Telegram <svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="brief-nav__next brief-send-vk" id="briefSendVk" type="button">Отправить в ВКонтакте <svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        <p class="brief-copy-note" id="briefCopyNote" role="status" aria-live="polite">Для ВКонтакте текст заявки будет скопирован — останется вставить его в диалог.</p>
+        <div class="brief-nav" style="justify-content:center;border:0"><button class="brief-nav__back" id="briefEdit" type="button">Изменить ответы</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div aria-hidden="true" class="marquee">
+<div class="marquee__track">
+<div class="marquee__group">
+<span class="marquee__item">HTML <i>✦</i></span>
+<span class="marquee__item">CSS <i>✦</i></span>
+<span class="marquee__item">JavaScript <i>✦</i></span>
+<span class="marquee__item">React <i>✦</i></span>
+<span class="marquee__item">TypeScript <i>✦</i></span>
+<span class="marquee__item">GSAP <i>✦</i></span>
+<span class="marquee__item">Three.js <i>✦</i></span>
+<span class="marquee__item">Figma <i>✦</i></span>
+</div>
+</div>
+</div>
+<section class="section" id="contacts">
+<div class="container">
+<div class="contacts glass" data-reveal="">
+<span class="section__label">03 — Контакты</span>
+<h2 class="contacts__title">Давай сделаем<br/><span class="accent">что-то крутое</span></h2>
+<p class="contacts__text">Расскажи про задачу — отвечу в течение дня. Берусь за проекты, где важны детали и скорость.</p>
+<div class="contacts__actions">
+<div class="magnetic"><a class="btn btn--primary" href="#project-brief">Заполнить бриф <span class="arrow"><svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+<div class="magnetic"><a class="btn btn--primary" href="https://t.me/BellomorkanaI" rel="noopener" target="_blank">Telegram <span class="arrow"><svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+<div class="magnetic"><a class="btn" href="https://vk.ru/sndrmvssm" rel="noopener" target="_blank">ВКонтакте <span class="arrow"><svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<!-- УСЛУГИ -->
+<section class="page" data-page="services">
+<section class="section">
+<div class="container">
+<div class="section__head" data-reveal="">
+<span class="section__label">Услуги</span>
+<h2 class="section__title">Что я делаю<br/>и сколько это стоит</h2>
+</div>
+<div class="services">
+<div class="service" data-reveal="" data-tilt="">
+<span class="service__num">01 / START</span>
+<h3 class="service__title">Сайт для запуска</h3>
+<p class="service__desc">Одностраничный сайт, который ясно представляет продукт или услугу и ведёт посетителя к обращению.</p>
+<ul class="service__list"><li>Структура страницы под вашу задачу</li><li>Индивидуальный визуальный стиль</li><li>Адаптивная версия для телефона и ПК</li><li>Блоки преимуществ и призывы к действию</li><li>Контактный сценарий и базовая SEO-разметка</li></ul>
+<div class="service__price">от 10 000 ₽ <small>/ ориентир 1–2 недели</small></div>
+</div>
+<div class="service" data-reveal="" data-tilt="">
+<span class="service__num">02 / BUSINESS</span>
+<h3 class="service__title">Сайт компании</h3>
+<p class="service__desc">Многостраничный сайт с логичной навигацией, который подробно раскрывает компанию, услуги и преимущества.</p>
+<ul class="service__list"><li>Главная и внутренние страницы</li><li>Структура разделов и навигация</li><li>Единая дизайн-система интерфейса</li><li>Адаптивная реализация</li><li>Формы связи и базовая SEO-подготовка</li></ul>
+<div class="service__price">от 15 000 ₽ <small>/ ориентир 2–4 недели</small></div>
+</div>
+<div class="service" data-reveal="" data-tilt="">
+<span class="service__num">03 / ADD-ONS</span>
+<h3 class="service__title">Интерактив и спецэффекты</h3>
+<p class="service__desc">Дополнительный уровень выразительности для сайта, когда стандартной подачи недостаточно.</p>
+<ul class="service__list"><li>Микроанимации и сложные переходы</li><li>3D-сцены и WebGL-визуал</li><li>Интерактивные презентации продукта</li><li>Нестандартные пользовательские сценарии</li><li>Оценка объёма и сроков до начала работ</li></ul>
+<div class="service__price">По задаче <small>/ рассчитывается отдельно</small></div>
+</div>
+<p class="services__note" style="grid-column:1/-1;max-width:900px;color:var(--muted);font-size:.92rem;line-height:1.7;margin-top:4px">Стартовая стоимость — ориентир для базового объёма, а не цена любого проекта без ограничений. Итог зависит от количества и сложности экранов, готовности материалов и нужного функционала. До начала работы согласуем состав, сроки и фиксированную стоимость. Интеграции, каталог, личный кабинет, сложная анимация и 3D оцениваются отдельно.</p>
+</div>
+</div>
+</section>
+</section>
+<!-- ПРОЦЕСС -->
+<section class="page" data-page="process">
+<section class="section">
+<div class="container">
+<div class="section__head" data-reveal="">
+<span class="section__label">Процесс</span>
+<h2 class="section__title">От идеи до запуска —<br/>прозрачно на каждом этапе</h2>
+</div>
+<div class="process">
+<!-- Убран data-tilt -->
+<div class="step" data-reveal="">
+<div class="step__num">01</div>
+<div class="step__body"><h3>Бриф и цели</h3><p>Обсуждаем задачу, аудиторию и метрики. На выходе — понятное ТЗ и оценка сроков.</p></div>
+</div>
+<div class="step" data-reveal="">
+<div class="step__num">02</div>
+<div class="step__body"><h3>Дизайн</h3><p>Собираю прототип и визуал в Figma. Согласовываем каждый экран, прежде чем писать код.</p></div>
+</div>
+<div class="step" data-reveal="">
+<div class="step__num">03</div>
+<div class="step__body"><h3>Разработка</h3><p>Вёрстка, анимации, интеграции. Промежуточные демо на каждом этапе — без сюрпризов в конце.</p></div>
+</div>
+<div class="step" data-reveal="">
+<div class="step__num">04</div>
+<div class="step__body"><h3>Запуск и поддержка</h3><p>Тесты, оптимизация, деплой. 30 дней бесплатной поддержки после сдачи проекта.</p></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<!-- FAQ -->
+<section class="page" data-page="faq">
+<section class="section">
+<div class="container">
+<div class="section__head" data-reveal="">
+<span class="section__label">FAQ</span>
+<h2 class="section__title">Частые вопросы</h2>
+</div>
+<div class="faq">
+<div class="faq__item" data-reveal="">
+<button type="button" class="faq__q" aria-expanded="false">Сколько стоит сайт? <span class="faq__icon"></span></button>
+<div class="faq__a"><div><p>Стартовая стоимость лендинга — от 10 000 ₽, многостраничного сайта — от 15 000 ₽. Это ориентир для базового объёма. После брифа согласуем страницы, функциональность, сроки и итоговую стоимость. Каталог, личный кабинет, интеграции и сложные 3D-эффекты рассчитываются отдельно.</p></div></div>
+</div>
+<div class="faq__item" data-reveal="">
+<button type="button" class="faq__q" aria-expanded="false">Что входит в стартовую стоимость? <span class="faq__icon"></span></button>
+<div class="faq__a"><div><p>Базовый объём включает согласованную структуру, визуальную реализацию, адаптивную вёрстку и контактные сценарии. Точный состав фиксируем до старта. Дополнительные страницы, сложные интеграции, каталог, личный кабинет и 3D-функциональность оцениваются отдельно.</p></div></div>
+</div>
+<div class="faq__item" data-reveal="">
+<button type="button" class="faq__q" aria-expanded="false">Сколько времени занимает работа? <span class="faq__icon"></span></button>
+<div class="faq__a"><div><p>Лендинг обычно занимает 1–2 недели, многостраничный сайт — от 2–4 недель. Срок зависит от объёма материалов.</p></div></div>
+</div>
+<div class="faq__item" data-reveal="">
+<button type="button" class="faq__q" aria-expanded="false">Работаешь по договору? <span class="faq__icon"></span></button>
+<div class="faq__a"><div><p>Все ключевые условия, стоимость и этапы работы согласуем заранее. Формат оформления договорённостей обсуждаем до старта.</p></div></div>
+</div>
+<div class="faq__item" data-reveal="">
+<button type="button" class="faq__q" aria-expanded="false">Есть ли поддержка после сдачи? <span class="faq__icon"></span></button>
+<div class="faq__a"><div><p>В течение 30 дней после сдачи доступна бесплатная поддержка по исправлению ошибок в реализованном функционале. Новые разделы, дополнительные функции и развитие сайта обсуждаются отдельно.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer__inner">
+<span>© <span id="year">2026</span> centner.club — Frontend Developer</span>
+<a data-tab="home" href="#">Наверх ↑</a>
+</div>
+</footer>
+<!-- ===================== CDN БИБЛИОТЕКИ ===================== -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasGSAP = typeof window.gsap !== 'undefined';
+  const hasST   = typeof window.ScrollTrigger !== 'undefined';
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+
+  /* ============================================================
+     ИНТЕРАКТИВНЫЙ БРИФ
+     ============================================================ */
+  (function initProjectBrief(){
+    const root=document.getElementById('projectBrief');
+    if(!root) return;
+    const steps=[
+      {title:'Какой сайт вам нужен?',hint:'Выберите направление — от этого будет зависеть структура и подход к разработке.',multi:false,options:[
+        ['▤','Лендинг','Одностраничный сайт для услуги или продукта'],['▦','Сайт компании','Презентация бизнеса и его услуг'],['◇','Интернет-магазин','Каталог, корзина и оформление заказа'],['✳','Портфолио','Персональный сайт или сайт специалиста'],['⌘','Веб-сервис','Личный кабинет или нестандартный интерфейс'] ]},
+      {title:'Что важно реализовать?',hint:'Можно выбрать несколько пунктов. Отметьте только то, что действительно нужно.',multi:true,options:[
+        ['✦','Уникальный дизайн','Визуальная концепция под ваш бренд'],['↗','Анимации и 3D','Микровзаимодействия, эффекты, глубина'],['▣','Адаптивность','Корректная работа на телефонах и ПК'],['⌕','Формы и заявки','Обратная связь и сбор обращений'],['▤','Каталог / фильтры','Карточки, поиск и сортировка'],['◎','Админ-панель','Самостоятельное управление контентом'],['◉','Интеграции','Карты, CRM, платежи и внешние сервисы'],['⌁','SEO и скорость','Базовая оптимизация и производительность'] ]},
+      {title:'На какой бюджет ориентируемся?',hint:'Это ориентир для понимания масштаба. Точную стоимость определим после обсуждения деталей.',multi:false,options:[
+        ['₽','До 15 000 ₽','Небольшой объём работ'],['₽₽','15 000–30 000 ₽','Индивидуальный сайт с деталями'],['₽₽₽','30 000–60 000 ₽','Расширенная структура и функциональность'],['✦','От 60 000 ₽','Сложный проект или нестандартные задачи'],['…','Нужно обсудить','Помогите определить бюджет'] ]},
+      {title:'Когда планируете запуск?',hint:'Укажите комфортный срок. Если дата пока неизвестна — это нормально.',multi:false,options:[
+        ['⚡','Как можно скорее','Готовы начать в ближайшее время'],['◷','В течение месяца','Есть время на подготовку'],['▦','1–2 месяца','Плановый запуск'],['∞','Сроки гибкие','Главное — качественный результат'] ]}
+    ];
+    const state={answers:[null,[],null,null],step:0,name:'',details:''};
+    const options=document.getElementById('briefOptions'),question=document.getElementById('briefQuestion'),hint=document.getElementById('briefHint'),label=document.getElementById('briefStepLabel'),back=document.getElementById('briefBack'),next=document.getElementById('briefNext'),error=document.getElementById('briefError'),pane=document.getElementById('briefPane');
+    const progress=[...root.querySelectorAll('.brief-progress span')];
+    const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    function render(){const st=steps[state.step];label.textContent=`Шаг ${String(state.step+1).padStart(2,'0')} / 04`;question.textContent=st.title;hint.textContent=st.hint;back.disabled=state.step===0;const arrowSvg=`<svg class="ui-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10h10.8M10 4.8l5.3 5.2-5.3 5.2" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>`;next.innerHTML=state.step===3?`Продолжить ${arrowSvg}`:`Далее ${arrowSvg}`;progress.forEach((el,i)=>el.classList.toggle('is-active',i<=state.step));options.className='brief-options'+(state.step===1?' brief-options--features':'');options.innerHTML='';st.options.forEach((opt,i)=>{const selected=st.multi?state.answers[state.step].includes(i):state.answers[state.step]===i;const b=document.createElement('button');b.type='button';b.className='brief-option'+(selected?' is-selected':'');b.setAttribute('aria-pressed',selected?'true':'false');b.innerHTML=`<span class="brief-option__icon">${opt[0]}</span><span class="brief-option__copy"><strong>${esc(opt[1])}</strong><small>${esc(opt[2])}</small></span><span class="brief-option__check">${selected?'✓':''}</span>`;b.addEventListener('click',()=>{if(st.multi){const a=state.answers[state.step];state.answers[state.step]=a.includes(i)?a.filter(x=>x!==i):[...a,i]}else state.answers[state.step]=i;error.textContent='';renderOptionsOnly();});options.appendChild(b)});next.disabled=st.multi?state.answers[state.step].length===0:state.answers[state.step]===null;error.textContent='';}
+    function renderOptionsOnly(){const st=steps[state.step];[...options.children].forEach((b,i)=>{const selected=st.multi?state.answers[state.step].includes(i):state.answers[state.step]===i;b.classList.toggle('is-selected',selected);b.setAttribute('aria-pressed',selected?'true':'false');b.querySelector('.brief-option__check').textContent=selected?'✓':''});next.disabled=st.multi?state.answers[state.step].length===0:state.answers[state.step]===null;}
+    function selectedLabel(stepIndex){const st=steps[stepIndex],ans=state.answers[stepIndex];if(st.multi)return ans.map(i=>st.options[i][1]).join(', ');return ans===null?'Не выбрано':st.options[ans][1]}
+    function showSummary(){document.getElementById('briefWizard').style.display='none';const success=document.getElementById('briefSuccess');success.classList.add('is-visible');const summary=document.getElementById('briefSummary');summary.innerHTML=`<strong>Тип сайта:</strong> ${esc(selectedLabel(0))}<br><strong>Функции:</strong> ${esc(selectedLabel(1))}<br><strong>Бюджет:</strong> ${esc(selectedLabel(2))}<br><strong>Сроки:</strong> ${esc(selectedLabel(3))}`;}
+    back.addEventListener('click',()=>{if(state.step>0){state.step--;render()}});
+    next.addEventListener('click',()=>{if(next.disabled)return;if(state.step<3){state.step++;render();return;}showSummary()});
+    document.getElementById('briefEdit').addEventListener('click',()=>{document.getElementById('briefSuccess').classList.remove('is-visible');document.getElementById('briefWizard').style.display='block';state.step=0;render()});
+    function buildBriefMessage(){return ['Здравствуйте! Хочу обсудить разработку сайта.','',`Тип сайта: ${selectedLabel(0)}`,`Функции: ${selectedLabel(1)}`,`Бюджет: ${selectedLabel(2)}`,`Сроки: ${selectedLabel(3)}`,'','Расскажите, пожалуйста, о дальнейших шагах.'].join('\n')}
+    document.getElementById('briefSend').addEventListener('click',()=>{const url='https://t.me/BellomorkanaI?text='+encodeURIComponent(buildBriefMessage());window.open(url,'_blank','noopener,noreferrer')});
+    document.getElementById('briefSendVk').addEventListener('click',async()=>{
+      const message=buildBriefMessage();
+      // Открываем VK непосредственно в обработчике клика, чтобы браузер не заблокировал вкладку.
+      window.open('https://vk.ru/sndrmvssm','_blank','noopener,noreferrer');
+      const note=document.getElementById('briefCopyNote');
+      try{
+        if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(message);note.textContent='Текст заявки скопирован. Вставьте его в открывшийся диалог ВКонтакте.';}
+        else{const field=document.createElement('textarea');field.value=message;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();const copied=document.execCommand('copy');field.remove();note.textContent=copied?'Текст заявки скопирован. Вставьте его в диалог ВКонтакте.':'ВКонтакте открыт. Скопируйте ответы из блока выше и отправьте их в сообщении.';}
+      }catch(e){note.textContent='ВКонтакте открыт. Если текст не скопировался автоматически, скопируйте ответы из блока выше.';}
+    });
+    render();
+  })();
+
+  /* ============================================================
+     ЗВУК
+     ============================================================ */
+  let clickSound = null;
+  let audioCtx = null;
+
+  if (typeof Howl !== 'undefined') {
+    clickSound = new Howl({
+      src: ['https://cdn.jsdelivr.net/gh/rafaelrinaldi/sound-effects@master/click.mp3'],
+      volume: 0.05,
+      html5: false,
+      onloaderror: () => { clickSound = null; }
+    });
+  }
+
+  function playClick() {
+    if (clickSound) { clickSound.play(); } 
+    else {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+        osc.type = 'sine'; osc.frequency.setValueAtTime(600, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(300, audioCtx.currentTime + 0.05);
+        gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(); osc.stop(audioCtx.currentTime + 0.05);
+      } catch (e) {}
+    }
+  }
+  document.addEventListener('click', function unlockAudio() {
+    if (typeof Howler !== 'undefined' && Howler.ctx && Howler.ctx.state === 'suspended') Howler.ctx.resume();
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    document.removeEventListener('click', unlockAudio);
+  }, { capture: true, once: true });
+
+  /* ============================================================
+     THREE.JS — ГЛОБАЛЬНЫЙ 3D ФОН
+     ============================================================ */
+  (function initThreeJS() {
+    if (typeof THREE === 'undefined') return;
+    const canvas = document.getElementById('webgl-bg');
+    if (!canvas) return;
+    try {
+      const renderer = new THREE.WebGLRenderer({
+        canvas, alpha: true, antialias: true,
+        powerPreference: 'high-performance'
+      });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 720 ? 1 : 1.5));
+      renderer.setClearColor(0x000000, 0);
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 120);
+      camera.position.set(0, 0, 12);
+
+      const world = new THREE.Group();
+      scene.add(world);
+
+      // Главный wireframe-объект и его светящийся контур.
+      const heroGroup = new THREE.Group();
+      heroGroup.position.set(4.05, -0.25, -1.2);
+      world.add(heroGroup);
+      const icoGeometry = new THREE.IcosahedronGeometry(2.65, 2);
+      const wire = new THREE.Mesh(icoGeometry, new THREE.MeshBasicMaterial({
+        color: 0xccff00, wireframe: true, transparent: true, opacity: 0.19
+      }));
+      heroGroup.add(wire);
+      const inner = new THREE.Mesh(
+        new THREE.IcosahedronGeometry(1.72, 1),
+        new THREE.MeshBasicMaterial({ color: 0x9abf00, wireframe: true, transparent: true, opacity: 0.075 })
+      );
+      heroGroup.add(inner);
+
+      // Орбитальные кольца добавляют объём и движение, не перегружая интерфейс.
+      const ringA = new THREE.Mesh(
+        new THREE.TorusGeometry(3.15, 0.009, 8, 180),
+        new THREE.MeshBasicMaterial({ color: 0xccff00, transparent: true, opacity: 0.23 })
+      );
+      ringA.rotation.set(1.05, 0.35, -0.3);
+      heroGroup.add(ringA);
+      const ringB = new THREE.Mesh(
+        new THREE.TorusGeometry(2.95, 0.006, 8, 160),
+        new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.12 })
+      );
+      ringB.rotation.set(0.2, 1.12, 0.55);
+      heroGroup.add(ringB);
+
+      // Малые геометрические объекты на разных планах глубины.
+      const accents = [];
+      const accentMaterials = [
+        new THREE.MeshBasicMaterial({ color: 0xccff00, wireframe: true, transparent: true, opacity: 0.32 }),
+        new THREE.MeshBasicMaterial({ color: 0xeaff9a, wireframe: true, transparent: true, opacity: 0.2 })
+      ];
+      const shapes = [
+        { geo: new THREE.OctahedronGeometry(0.42, 0), pos: [-4.7, 1.7, -1.5], speed: 0.42 },
+        { geo: new THREE.TetrahedronGeometry(0.32, 0), pos: [1.0, -2.9, -2.0], speed: -0.55 },
+        { geo: new THREE.IcosahedronGeometry(0.28, 1), pos: [-2.8, -1.9, -0.8], speed: 0.3 },
+        { geo: new THREE.OctahedronGeometry(0.22, 0), pos: [5.9, 2.1, -3.2], speed: -0.38 }
+      ];
+      shapes.forEach((item, i) => {
+        const obj = new THREE.Mesh(item.geo, accentMaterials[i % accentMaterials.length]);
+        obj.position.set(...item.pos);
+        world.add(obj);
+        accents.push({ obj, speed: item.speed, baseY: item.pos[1], phase: i * 1.7 });
+      });
+
+      // Частицы в глубине сцены.
+      const particleCount = window.innerWidth < 720 ? 75 : 155;
+      const positions = new Float32Array(particleCount * 3);
+      const drift = new Float32Array(particleCount * 3);
+      for (let i = 0; i < particleCount; i++) {
+        positions[i * 3] = (Math.random() - 0.5) * 22;
+        positions[i * 3 + 1] = (Math.random() - 0.5) * 13;
+        positions[i * 3 + 2] = (Math.random() - 0.5) * 9 - 2;
+        drift[i * 3] = (Math.random() - 0.5) * 0.0018;
+        drift[i * 3 + 1] = 0.001 + Math.random() * 0.002;
+      }
+      const particlesGeometry = new THREE.BufferGeometry();
+      particlesGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+      const particles = new THREE.Points(particlesGeometry, new THREE.PointsMaterial({
+        color: 0xccff00, size: window.innerWidth < 720 ? 0.035 : 0.045,
+        transparent: true, opacity: 0.34, sizeAttenuation: true
+      }));
+      world.add(particles);
+
+      // Лёгкая сетка у нижнего края сцены.
+      const grid = new THREE.GridHelper(34, 34, 0xccff00, 0x7b941e);
+      grid.position.set(0, -5.3, -3.5);
+      grid.material.transparent = true;
+      grid.material.opacity = 0.075;
+      world.add(grid);
+
+      let targetX = 0, targetY = 0, pointerX = 0, pointerY = 0;
+      if (isFinePointer) {
+        window.addEventListener('mousemove', (e) => {
+          targetX = (e.clientX / window.innerWidth - 0.5) * 0.8;
+          targetY = (e.clientY / window.innerHeight - 0.5) * -0.55;
+        }, { passive: true });
+      }
+
+      function resize() {
+        const w = Math.max(1, window.innerWidth);
+        const h = Math.max(1, window.innerHeight);
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        // На узких экранах композиция смещается к правому краю и становится компактнее.
+        heroGroup.position.x = w < 720 ? 3.1 : 4.05;
+        heroGroup.scale.setScalar(w < 720 ? 0.72 : 1);
+      }
+      window.addEventListener('resize', resize, { passive: true });
+      resize();
+
+      const clock = new THREE.Clock();
+      let frame = 0;
+      function animate() {
+        frame = requestAnimationFrame(animate);
+        if (document.hidden) return;
+        const t = clock.getElapsedTime();
+        const motionScale = reduceMotion ? 0.18 : 1;
+        pointerX += (targetX - pointerX) * 0.035;
+        pointerY += (targetY - pointerY) * 0.035;
+        world.position.x += (pointerX * 0.42 - world.position.x) * 0.025;
+        world.position.y += (pointerY * 0.35 - world.position.y) * 0.025;
+        heroGroup.rotation.x = Math.sin(t * 0.22 * motionScale) * 0.13;
+        heroGroup.rotation.y = t * 0.105 * motionScale;
+        wire.rotation.z = Math.sin(t * 0.17 * motionScale) * 0.12;
+        inner.rotation.y = -t * 0.14 * motionScale;
+        ringA.rotation.z = t * 0.035 * motionScale;
+        ringB.rotation.x = 0.2 + Math.sin(t * 0.13 * motionScale) * 0.08;
+        accents.forEach(({ obj, speed, baseY, phase }) => {
+          obj.rotation.x += speed * 0.002 * motionScale;
+          obj.rotation.y += speed * 0.003 * motionScale;
+          obj.position.y = baseY + Math.sin(t * 0.45 * motionScale + phase) * 0.16;
+        });
+        const pos = particlesGeometry.attributes.position.array;
+        for (let i = 0; i < particleCount; i++) {
+          pos[i * 3] += drift[i * 3] * motionScale;
+          pos[i * 3 + 1] += drift[i * 3 + 1] * motionScale;
+          if (pos[i * 3 + 1] > 6.8) pos[i * 3 + 1] = -6.8;
+          if (pos[i * 3] > 11) pos[i * 3] = -11;
+          if (pos[i * 3] < -11) pos[i * 3] = 11;
+        }
+        particlesGeometry.attributes.position.needsUpdate = true;
+        renderer.render(scene, camera);
+      }
+      animate();
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && !frame) animate();
+      });
+    } catch (error) {
+      console.warn('3D-сцена недоступна, используется обычный фон:', error);
+      canvas.style.display = 'none';
+    }
+  })();
+
+  /* ============================================================
+     КУРСОР
+     ============================================================ */
+  (function initCursor() {
+    const cursor = document.getElementById('cursor');
+    if (!cursor || !isFinePointer) return;
+    document.body.classList.add('has-cursor');
+    let mouseX = window.innerWidth / 2, mouseY = window.innerHeight / 2;
+    let posX = mouseX, posY = mouseY;
+    cursor.style.opacity = '1';
+    const selector = 'a, button, [role="button"], .work, .magnetic, .tab, .faq__q, .service, .step, .contact-choice, .brief-option, .brief-nav__next';
+    window.addEventListener('pointermove', e => { if(e.pointerType === 'touch') return; mouseX=e.clientX; mouseY=e.clientY; cursor.style.opacity='1'; }, {passive:true});
+    document.addEventListener('pointerover', e => { if(e.target instanceof Element && e.target.closest(selector)) cursor.classList.add('is-hover'); });
+    document.addEventListener('pointerout', e => {
+      const from=e.target instanceof Element?e.target.closest(selector):null;
+      const to=e.relatedTarget instanceof Element?e.relatedTarget.closest(selector):null;
+      if(from && !to) cursor.classList.remove('is-hover');
+    });
+    document.addEventListener('pointerdown',()=>cursor.classList.add('is-hover'));
+    document.addEventListener('pointerup',()=>cursor.classList.remove('is-hover'));
+    document.addEventListener('pointerleave',()=>{cursor.style.opacity='0';cursor.classList.remove('is-hover')});
+    document.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')cursor.style.opacity='1'});
+    function loop(){
+      const ease=reduceMotion?1:.32;
+      posX+=(mouseX-posX)*ease;posY+=(mouseY-posY)*ease;
+      cursor.style.transform=`translate3d(${posX}px,${posY}px,0) translate(-50%,-50%)`;
+      requestAnimationFrame(loop);
+    }
+    loop();
+  })();
+
+  /* ============================================================
+     LENIS
+     ============================================================ */
+  let lenis = null;
+  if (window.Lenis && !reduceMotion) {
+    lenis = new Lenis({
+      duration: 1.1,
+      easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+      touchMultiplier: 1.8
+    });
+    if (hasGSAP && hasST) {
+      gsap.registerPlugin(ScrollTrigger);
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(time => lenis.raf(time * 1000));
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      (function raf(time) { lenis.raf(time); requestAnimationFrame(raf); })(0);
+    }
+    lenis.stop();
+  }
+
+  /* ============================================================
+     ПРЕЛОАДЕР
+     ============================================================ */
+  (function initPreloader() {
+    const preloader = document.getElementById('preloader');
+    const countEl = document.getElementById('preloaderCount');
+    const barEl = document.getElementById('preloaderBar');
+    if (!preloader || !countEl || !barEl) {
+      document.body.classList.remove('is-loading');
+      return;
+    }
+
+    let pageLoaded = document.readyState === 'complete';
+    let progress = 0;
+    let finished = false;
+    let rafId = 0;
+    const startedAt = Date.now();
+    const minVisibleMs = reduceMotion ? 250 : 1050;
+    const maxWaitMs = 7000;
+
+    const paint = value => {
+      progress = Math.max(progress, Math.min(100, value));
+      countEl.textContent = String(Math.round(progress));
+      barEl.style.transform = `scaleX(${progress / 100})`;
+    };
+
+    function closePreloader() {
+      if (finished) return;
+      finished = true;
+      if (rafId) cancelAnimationFrame(rafId);
+      paint(100);
+      const reveal = () => {
+        preloader.style.transition = reduceMotion ? 'none' : 'transform .85s cubic-bezier(.76,0,.24,1), opacity .35s ease';
+        preloader.style.transform = 'translate3d(0,-100%,0)';
+        preloader.style.opacity = '0.98';
+        window.setTimeout(() => {
+          preloader.style.display = 'none';
+          document.body.classList.remove('is-loading');
+          if (lenis && typeof lenis.start === 'function') lenis.start();
+          if (hasGSAP && !reduceMotion) {
+            gsap.fromTo('.hero__title .char', {yPercent:118}, {yPercent:0,duration:.85,stagger:.018,ease:'power4.out',clearProps:'transform'});
+            gsap.fromTo('.hero-fade', {y:22,opacity:0}, {y:0,opacity:1,duration:.7,stagger:.07,ease:'power3.out',clearProps:'all'});
+          }
+        }, reduceMotion ? 0 : 880);
+      };
+      reveal();
+    }
+
+    function tick() {
+      if (finished) return;
+      const elapsed = Date.now() - startedAt;
+      // A deliberate, smooth ramp to 88%; the last part waits for the page's load event.
+      const staged = Math.min(88, (elapsed / (reduceMotion ? 300 : 1650)) * 88);
+      paint(staged);
+      if (pageLoaded && elapsed >= minVisibleMs) {
+        const finishStart = progress;
+        const finishAt = Date.now();
+        const complete = () => {
+          if (finished) return;
+          const t = Math.min(1, (Date.now() - finishAt) / (reduceMotion ? 80 : 420));
+          paint(finishStart + (100 - finishStart) * (1 - Math.pow(1 - t, 3)));
+          if (t < 1) rafId = requestAnimationFrame(complete);
+          else closePreloader();
+        };
+        rafId = requestAnimationFrame(complete);
+        return;
+      }
+      if (elapsed >= maxWaitMs) {
+        pageLoaded = true;
+        rafId = requestAnimationFrame(tick);
+        return;
+      }
+      rafId = requestAnimationFrame(tick);
+    }
+
+    const markLoaded = () => { pageLoaded = true; };
+    window.addEventListener('load', markLoaded, {once:true});
+    if (pageLoaded) window.setTimeout(markLoaded, 0);
+    rafId = requestAnimationFrame(tick);
+  })();
+
+  /* ============================================================
+     ШАПКА
+     ============================================================ */
+  (function initHeader() {
+    const header = document.getElementById('header');
+    let lastY = window.scrollY;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      header.classList.toggle('is-scrolled', y > 40);
+      if (y > 140 && y > lastY + 4) header.classList.add('is-hidden');
+      else if (y < lastY - 4 || y < 140) header.classList.remove('is-hidden');
+      lastY = y;
+    }, { passive: true });
+  })();
+
+  /* РАЗБИВКА ЗАГОЛОВКА */
+  document.querySelectorAll('[data-split]').forEach((el) => {
+    const text = el.textContent.trim();
+    el.textContent = '';
+    text.split('').forEach((ch) => {
+      const wrap = document.createElement('span'); wrap.className = 'char-wrap';
+      const chEl = document.createElement('span'); chEl.className = 'char';
+      chEl.textContent = ch === ' ' ? '\u00A0' : ch;
+      wrap.appendChild(chEl); el.appendChild(wrap);
+    });
+  });
+
+  /* ЧАСТИЦЫ ПРИ КЛИКЕ */
+  (function initClickCanvas() {
+    const canvas = document.getElementById('click-canvas');
+    if (!canvas || window.innerWidth <= 720 || reduceMotion) return;
+
+    const ctx = canvas.getContext('2d');
+    let width = window.innerWidth, height = window.innerHeight;
+    let particles = [];
+    canvas.width = width; canvas.height = height;
+    window.addEventListener('resize', () => { width = canvas.width = window.innerWidth; height = canvas.height = window.innerHeight; });
+
+    class Particle {
+      constructor(x, y) {
+        this.x = x; this.y = y;
+        const angle = Math.random() * Math.PI * 2;
+        const speed = Math.random() * 6 + 2;
+        this.vx = Math.cos(angle) * speed; this.vy = Math.sin(angle) * speed;
+        this.size = Math.random() * 3 + 1; this.life = 1; this.decay = Math.random() * 0.02 + 0.02;
+        this.color = Math.random() > 0.2 ? '204, 255, 0' : '255, 255, 255';
+      }
+      update() {
+        this.x += this.vx; this.y += this.vy; this.vx *= 0.95; this.vy *= 0.95;
+        this.vy += 0.1; this.life -= this.decay;
+      }
+      draw() {
+        ctx.fillStyle = `rgba(${this.color}, ${this.life})`;
+        ctx.beginPath(); ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+
+    window.addEventListener('mousedown', (e) => {
+      for (let i = 0; i < 10; i++) particles.push(new Particle(e.clientX, e.clientY));
+    });
+
+    function animate() {
+      ctx.clearRect(0, 0, width, height);
+      for (let i = particles.length - 1; i >= 0; i--) {
+        let p = particles[i]; p.update(); p.draw();
+        if (p.life <= 0) particles.splice(i, 1);
+      }
+      requestAnimationFrame(animate);
+    }
+    animate();
+  })();
+
+  /* БЕГУЩАЯ СТРОКА */
+  document.querySelectorAll('.marquee__track').forEach(track => {
+    const group = track.querySelector('.marquee__group');
+    if (!group) return;
+    const clone = group.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.appendChild(clone);
+  });
+
+  /* 3D TILT (ТОЛЬКО ДЛЯ ПОРТФОЛИО И УСЛУГ) */
+  if (window.VanillaTilt && isFinePointer && !reduceMotion) {
+    VanillaTilt.init(document.querySelectorAll('.work, .service'), {
+      max: 8, speed: 400, perspective: 1000, scale: 1.01, glare: true, 'max-glare': 0.1, gyroscope: false
+    });
+    // .step полностью убран из VanillaTilt
+  }
+
+  /* МАГНИТНЫЕ КНОПКИ */
+  (function initMagnetic() {
+    if (!hasGSAP || !isFinePointer) return;
+    document.querySelectorAll('.magnetic').forEach(wrap => {
+      const inner = wrap.firstElementChild;
+      if (!inner) return;
+      wrap.addEventListener('mousemove', e => {
+        const rect = wrap.getBoundingClientRect();
+        const x = e.clientX - (rect.left + rect.width / 2);
+        const y = e.clientY - (rect.top + rect.height / 2);
+        gsap.to(inner, { x: x * 0.4, y: y * 0.4, duration: 0.4, ease: 'power2.out' });
+      });
+      wrap.addEventListener('mouseleave', () => {
+        gsap.to(inner, { x: 0, y: 0, duration: 0.7, ease: 'elastic.out(1, 0.4)' });
+      });
+    });
+  })();
+
+  /* МОДАЛЬНОЕ ОКНО КОНТАКТОВ */
+  const contactModal = document.getElementById('contact-choice');
+  const contactPanel = contactModal?.querySelector('.contact-modal__panel');
+  const contactOpeners = document.querySelectorAll('[data-contact-open]');
+  const contactClose = contactModal?.querySelector('[data-contact-close]');
+  let previousFocus = null;
+  function openContactModal(e) {
+    e?.preventDefault();
+    if (!contactModal) return;
+    previousFocus = document.activeElement;
+    contactModal.classList.add('is-open');
+    contactModal.setAttribute('aria-hidden', 'false');
+    contactModal.removeAttribute('inert');
+    document.body.classList.add('contact-modal-open');
+    window.setTimeout(() => { if (contactClose) contactClose.focus(); else contactPanel?.focus(); }, 80);
+  }
+  function closeContactModal() {
+    if (!contactModal) return;
+    contactModal.classList.remove('is-open');
+    contactModal.setAttribute('aria-hidden', 'true');
+    contactModal.setAttribute('inert', '');
+    document.body.classList.remove('contact-modal-open');
+    previousFocus?.focus?.();
+  }
+  contactOpeners.forEach(button => button.addEventListener('click', openContactModal));
+  contactClose?.addEventListener('click', closeContactModal);
+  contactModal?.addEventListener('click', e => { if (e.target === contactModal) closeContactModal(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && contactModal?.classList.contains('is-open')) closeContactModal();
+    if (e.key === 'Tab' && contactModal?.classList.contains('is-open')) {
+      const focusables = [...contactModal.querySelectorAll('a[href],button:not([disabled])')];
+      if (!focusables.length) return;
+      const first = focusables[0], last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ВКЛАДКИ */
+  const tabButtons = document.querySelectorAll('[data-tab]');
+  const pages = document.querySelectorAll('.page');
+
+  function activatePage(id) {
+    if (!id) return;
+    const targetPage = [...pages].find(page => page.dataset.page === id);
+    if (!targetPage) return;
+
+    pages.forEach(p => p.classList.toggle('is-active', p.dataset.page === id));
+    tabButtons.forEach(btn => {
+      if (btn.classList.contains('tab')) btn.classList.toggle('is-active', btn.dataset.tab === id);
+    });
+
+    document.getElementById('header').classList.remove('is-hidden');
+    if (lenis) lenis.scrollTo(0, { immediate: true });
+    else window.scrollTo(0, 0);
+
+    if (hasGSAP) {
+      const els = targetPage.querySelectorAll('[data-reveal], .service, .step, .faq__item');
+      if (els.length) {
+        gsap.fromTo(els, 
+          { y: 40, opacity: 0, rotationX: -10, transformPerspective: 1000 },
+          { y: 0, opacity: 1, rotationX: 0, duration: 0.7, stagger: 0.06, ease: 'power2.out', overwrite: true, clearProps: "transform" }
+        );
+      }
+    }
+    if (hasST) setTimeout(() => ScrollTrigger.refresh(), 50);
+  }
+
+  document.addEventListener('click', e => {
+    const trigger = e.target.closest('[data-tab]');
+    if (!trigger) return;
+    e.preventDefault();
+    activatePage(trigger.dataset.tab);
+  });
+
+
+  /* ГАЛЕРЕИ ПРОЕКТОВ — независимое перелистывание экранов */
+  document.querySelectorAll('.project-gallery').forEach(gallery => {
+    const slides = [...gallery.querySelectorAll('.project-slide')];
+    const dots = [...gallery.querySelectorAll('.project-gallery__dot')];
+    let current = 0;
+    const show = index => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle('is-active', i === current));
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('is-active', i === current);
+        dot.setAttribute('aria-current', i === current ? 'true' : 'false');
+      });
+    };
+    gallery.querySelector('[data-gallery-prev]')?.addEventListener('click', e => {
+      e.stopPropagation(); show(current - 1);
+    });
+    gallery.querySelector('[data-gallery-next]')?.addEventListener('click', e => {
+      e.stopPropagation(); show(current + 1);
+    });
+    dots.forEach((dot, i) => dot.addEventListener('click', e => {
+      e.stopPropagation(); show(i);
+    }));
+    let touchStartX = 0;
+    gallery.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, {passive:true});
+    gallery.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 35) show(current + (dx < 0 ? 1 : -1));
+    }, {passive:true});
+  });
+
+
+
+  /* МИКРОВЗАИМОДЕЙСТВИЯ В ДЕМО-ИНТЕРФЕЙСАХ */
+  document.addEventListener('click', e => {
+    const fav = e.target.closest('.ec-icon[aria-pressed], .ec-icon[aria-label*="избранное"]');
+    if (fav) {
+      e.stopPropagation();
+      const active = fav.classList.toggle('is-fav');
+      fav.textContent = active ? '♥' : '♡';
+      fav.setAttribute('aria-pressed', active ? 'true' : 'false');
+      fav.setAttribute('aria-label', active ? 'Убрать из избранного' : 'Добавить в избранное');
+      return;
+    }
+
+    const pay = e.target.closest('.ec-pay');
+    if (pay) {
+      const group = pay.closest('.ec-paymethod');
+      group?.querySelectorAll('.ec-pay').forEach(option => {
+        const selected = option === pay;
+        option.classList.toggle('active', selected);
+        option.setAttribute('aria-checked', selected ? 'true' : 'false');
+      });
+      return;
+    }
+
+    const filter = e.target.closest('.ec-filter-option');
+    if (filter) {
+      filter.classList.toggle('is-selected');
+      return;
+    }
+
+    const day = e.target.closest('.pf-day');
+    if (day) {
+      day.classList.toggle('is-selected');
+      return;
+    }
+
+    const studioFilter = e.target.closest('.sk-filter-control');
+    if (studioFilter) {
+      const choices = ['Фильтр: Все направления ⌄', 'Фильтр: Цифровые продукты ⌄', 'Фильтр: Айдентика ⌄', 'Фильтр: 3D и эксперименты ⌄'];
+      const current = studioFilter.textContent.trim();
+      const next = (choices.indexOf(current) + 1) % choices.length;
+      studioFilter.textContent = choices[next];
+    }
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const interactive = e.target.closest('.ec-filter-option, .ec-icon[aria-label], .ec-pay, .pf-day, .sk-filter-control');
+    if (!interactive) return;
+    e.preventDefault();
+    interactive.click();
+  });
+
+
+  /* FAQ */
+  document.addEventListener('click', e => {
+    const q = e.target.closest('.faq__q');
+    if (!q) return;
+    const item = q.closest('.faq__item');
+    const isOpen = item.classList.contains('is-open');
+    item.parentElement.querySelectorAll('.faq__item').forEach(sib => {
+      const open = sib === item ? !isOpen : false;
+      sib.classList.toggle('is-open', open);
+      sib.querySelector('.faq__q')?.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ЗВУКИ */
+  document.addEventListener('click', e => {
+    if (e.target.closest('a, button, .btn, .tab, .faq__q')) playClick();
+  });
+
+  // Звук не запускается при наведении: только при явном действии пользователя.
+
+  /* ЯКОРЯ */
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link || link.hasAttribute('data-tab')) return;
+    const href = link.getAttribute('href');
+    if (!href || href.length < 2) return;
+    const target = document.querySelector(href);
+    if (!target) return;
+    e.preventDefault();
+    if (lenis) lenis.scrollTo(target, { offset: -70, duration: 1.2 });
+    else target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  /* GSAP REVEAL */
+  if (hasGSAP && hasST && !reduceMotion) {
+    gsap.utils.toArray('[data-page="home"] [data-reveal]').forEach(el => {
+      gsap.from(el, { y: 50, opacity: 0, duration: 0.9, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 85%', once: true } });
+    });
+    gsap.utils.toArray('[data-page="home"] .work').forEach((card, i) => {
+      gsap.from(card, { y: 40 + i * 5, opacity: 0, rotationX: 5, transformPerspective: 1000, duration: 0.9, ease: 'power2.out', scrollTrigger: { trigger: card, start: 'top 90%', once: true } });
+    });
+  }
+})();
+</script>
+</body>
+</html>
