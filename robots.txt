@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pewdoraze228.github.io/centnerclub-site/sitemap.xml
